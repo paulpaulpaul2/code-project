@@ -1,0 +1,2438 @@
+Path: ReplicatedStorage.Module.Config.MakeConfig
+--------------------------------------------------------------------------------
+냉기의 검 = {
+  Require = {
+    철 = {
+      Name = 철
+      Number = 100
+    }
+    신비한 눈 = {
+      Name = 신비한 눈
+      Number = 150
+    }
+    돌 = {
+      Name = 돌
+      Number = 50
+    }
+    옥 = {
+      Name = 옥
+      Number = 35
+    }
+    데저트 코어 = {
+      Name = 데저트 코어
+      Number = 1
+    }
+    가죽 = {
+      Name = 가죽
+      Number = 2
+    }
+    다이아몬드 = {
+      Name = 다이아몬드
+      Number = 1
+    }
+  }
+  RequireGold = 12500
+  Name = 냉기의 검
+  RequireTime = 200
+}
+선혈도 = {
+  Require = {
+    철 = {
+      Name = 철
+      Number = 25
+    }
+    부러진 선혈도 = {
+      Name = 부러진 선혈도
+      Number = 1
+    }
+    부러진 칼날 = {
+      Name = 부러진 칼날
+      Number = 10
+    }
+    옥 = {
+      Name = 옥
+      Number = 100
+    }
+    천 = {
+      Name = 천
+      Number = 25
+    }
+    가죽 = {
+      Name = 가죽
+      Number = 3
+    }
+    다이아몬드 = {
+      Name = 다이아몬드
+      Number = 4
+    }
+  }
+  RequireGold = 25000
+  Name = 선혈도
+  RequireTime = 300
+}
+데저트의 전설 = {
+  Require = {
+    모래 = {
+      Name = 모래
+      Number = 500
+    }
+    철 = {
+      Name = 철
+      Number = 105
+    }
+    사암 = {
+      Name = 사암
+      Number = 12
+    }
+    천 = {
+      Name = 천
+      Number = 25
+    }
+    가죽 = {
+      Name = 가죽
+      Number = 8
+    }
+    다이아몬드 = {
+      Name = 다이아몬드
+      Number = 10
+    }
+  }
+  RequireGold = 7250
+  Name = 데저트의 전설
+  RequireTime = 180
+}
+맹세의 검 = {
+  Require = {
+    모래 = {
+      Name = 모래
+      Number = 250
+    }
+    철 = {
+      Name = 철
+      Number = 25
+    }
+    천 = {
+      Name = 천
+      Number = 16
+    }
+    가죽 = {
+      Name = 가죽
+      Number = 2
+    }
+    다이아몬드 = {
+      Name = 다이아몬드
+      Number = 1
+    }
+  }
+  RequireGold = 3000
+  Name = 맹세의 검
+  RequireTime = 90
+}
+겨울성의 재보 = {
+  Require = {
+    태초의 암석 = {
+      Name = 태초의 암석
+      Number = 1
+    }
+    태초의 전기 = {
+      Name = 태초의 전기
+      Number = 1
+    }
+    에테르 = {
+      Name = 에테르
+      Number = 1
+    }
+    태초의 빛 = {
+      Name = 태초의 빛
+      Number = 1
+    }
+    태초의 광물 = {
+      Name = 태초의 광물
+      Number = 1
+    }
+  }
+  RequireGold = 50000
+  Name = 겨울성의 재보
+  RequireTime = 300
+}
+고블린의 분노 = {
+  Require = {
+    고블린 피 = {
+      Name = 고블린 피
+      Number = 999
+    }
+  }
+  RequireGold = 1500
+  Name = 고블린의 분노
+  RequireTime = 30
+}
+툰드라의 기회 = {
+  Require = {
+    철 = {
+      Name = 철
+      Number = 80
+    }
+    마그마 코어 = {
+      Name = 마그마 코어
+      Number = 1
+    }
+    예티의 이빨 = {
+      Name = 예티의 이빨
+      Number = 28
+    }
+    옥 = {
+      Name = 옥
+      Number = 50
+    }
+    신비한 눈 = {
+      Name = 신비한 눈
+      Number = 200
+    }
+    가죽 = {
+      Name = 가죽
+      Number = 3
+    }
+    다이아몬드 = {
+      Name = 다이아몬드
+      Number = 3
+    }
+  }
+  RequireGold = 16000
+  Name = 툰드라의 기회
+  RequireTime = 200
+}
+저주받은 눈 = {
+  Require = {
+    철 = {
+      Name = 철
+      Number = 255
+    }
+    태초의 광물 = {
+      Name = 태초의 광물
+      Number = 1
+    }
+    다이아몬드 = {
+      Name = 다이아몬드
+      Number = 2
+    }
+    옥 = {
+      Name = 옥
+      Number = 50
+    }
+    신비한 눈 = {
+      Name = 신비한 눈
+      Number = 166
+    }
+    예티의 이빨 = {
+      Name = 예티의 이빨
+      Number = 34
+    }
+    눈부신 결정 = {
+      Name = 딱딱한 피부
+      Number = 15
+    }
+  }
+  RequireGold = 30000
+  Name = 저주받은 눈
+  RequireTime = 300
+}
+강철 대검 = {
+  Require = {
+    슬라임 점액 = {
+      Name = 슬라임 점액
+      Number = 40
+    }
+    철 = {
+      Name = 철
+      Number = 30
+    }
+    고블린 코어 = {
+      Name = 고블린 코어
+      Number = 1
+    }
+    고블린 피 = {
+      Name = 고블린 피
+      Number = 25
+    }
+  }
+  RequireGold = 2100
+  Name = 강철 대검
+  RequireTime = 90
+}
+카타나 = {
+  Require = {
+    철 = {
+      Name = 철
+      Number = 50
+    }
+    천 = {
+      Name = 천
+      Number = 15
+    }
+    부러진 칼날 = {
+      Name = 부러진 칼날
+      Number = 4
+    }
+    옥 = {
+      Name = 옥
+      Number = 25
+    }
+    데저트 코어 = {
+      Name = 데저트 코어
+      Number = 1
+    }
+    가죽 = {
+      Name = 가죽
+      Number = 10
+    }
+    다이아몬드 = {
+      Name = 다이아몬드
+      Number = 2
+    }
+  }
+  RequireGold = 10000
+  Name = 카타나
+  RequireTime = 180
+}
+골렘 파괴자 = {
+  Require = {
+    돌 = {
+      Name = 돌
+      Number = 300
+    }
+    마그마 코어 = {
+      Name = 마그마 코어
+      Number = 1
+    }
+    철 = {
+      Name = 철
+      Number = 120
+    }
+    금 = {
+      Name = 금
+      Number = 30
+    }
+    다이아몬드 = {
+      Name = 다이아몬드
+      Number = 5
+    }
+  }
+  RequireGold = 8000
+  Name = 골렘 파괴자
+  RequireTime = 180
+}
+철 검 = {
+  Require = {
+    철 = {
+      Name = 철
+      Number = 3
+    }
+    슬라임 점액 = {
+      Name = 슬라임 점액
+      Number = 30
+    }
+    돌 = {
+      Name = 돌
+      Number = 5
+    }
+  }
+  RequireGold = 1000
+  Name = 철 검
+  RequireTime = 60
+}
+샌드 단검 = {
+  Require = {
+    모래 = {
+      Name = 모래
+      Number = 100
+    }
+    철 = {
+      Name = 철
+      Number = 15
+    }
+    금 = {
+      Name = 금
+      Number = 1
+    }
+    슬라임 점액 = {
+      Name = 슬라임 점액
+      Number = 10
+    }
+  }
+  RequireGold = 1750
+  Name = 샌드 단검
+  RequireTime = 60
+}
+여명의 손길 = {
+  Require = {
+    금 = {
+      Name = 금
+      Number = 51
+    }
+    태초의 빛 = {
+      Name = 태초의 빛
+      Number = 1
+    }
+    딱딱한 피부 = {
+      Name = 딱딱한 피부
+      Number = 11
+    }
+    옥 = {
+      Name = 옥
+      Number = 111
+    }
+    신비한 눈 = {
+      Name = 신비한 눈
+      Number = 111
+    }
+    예티의 이빨 = {
+      Name = 예티의 이빨
+      Number = 21
+    }
+    다이아몬드 = {
+      Name = 다이아몬드
+      Number = 3
+    }
+  }
+  RequireGold = 25000
+  Name = 여명의 손길
+  RequireTime = 300
+}
+마그마 대검 = {
+  Require = {
+    마그마 코어 = {
+      Name = 마그마 코어
+      Number = 1
+    }
+    철 = {
+      Name = 철
+      Number = 150
+    }
+    골렘 코어 = {
+      Name = 골렘 코어
+      Number = 1
+    }
+    다이아몬드 = {
+      Name = 다이아몬드
+      Number = 3
+    }
+  }
+  RequireGold = 8800
+  Name = 마그마 대검
+  RequireTime = 180
+}
+일렉트릭 아이서 = {
+  Require = {
+    철 = {
+      Name = 철
+      Number = 200
+    }
+    태초의 전기 = {
+      Name = 태초의 전기
+      Number = 1
+    }
+    신비한 눈 = {
+      Name = 신비한 눈
+      Number = 164
+    }
+    옥 = {
+      Name = 옥
+      Number = 100
+    }
+    금 = {
+      Name = 금
+      Number = 15
+    }
+    예티의 이빨 = {
+      Name = 예티의 이빨
+      Number = 44
+    }
+    다이아몬드 = {
+      Name = 다이아몬드
+      Number = 5
+    }
+  }
+  RequireGold = 20000
+  Name = 일렉트릭 아이서
+  RequireTime = 240
+}
+왕의 검 = {
+  Require = {
+    금 = {
+      Name = 금
+      Number = 2
+    }
+    철 = {
+      Name = 철
+      Number = 5
+    }
+    슬라임 점액 = {
+      Name = 슬라임 점액
+      Number = 25
+    }
+    고블린 피 = {
+      Name = 고블린 피
+      Number = 15
+    }
+  }
+  RequireGold = 1350
+  Name = 왕의 검
+  RequireTime = 60
+}
+나무 검 = {
+  Require = {
+  }
+  RequireGold = 300
+  Name = 나무 검
+  RequireTime = 30
+}
+돌 검 = {
+  Require = {
+    고블린 피 = {
+      Name = 고블린 피
+      Number = 5
+    }
+    돌 = {
+      Name = 돌
+      Number = 10
+    }
+  }
+  RequireGold = 500
+  Name = 돌 검
+  RequireTime = 60
+}
+미라 학살자 = {
+  Require = {
+    모래 = {
+      Name = 모래
+      Number = 80
+    }
+    철 = {
+      Name = 철
+      Number = 50
+    }
+    사암 = {
+      Name = 사암
+      Number = 15
+    }
+    천 = {
+      Name = 천
+      Number = 12
+    }
+    가죽 = {
+      Name = 가죽
+      Number = 4
+    }
+    다이아몬드 = {
+      Name = 다이아몬드
+      Number = 2
+    }
+  }
+  RequireGold = 5000
+  Name = 미라 학살자
+  RequireTime = 120
+}
+--------------------------------------------------------------------------------
+
+Path: ReplicatedStorage.Module.Config.MakeItemConfig
+--------------------------------------------------------------------------------
+체력 포션(중) = {
+  Require = {
+    고블린 피 = {
+      Name = 고블린 피
+      Number = 10
+    }
+    슬라임 점액 = {
+      Name = 슬라임 점액
+      Number = 30
+    }
+  }
+  RequireGold = 100
+  Name = 체력 포션(중)
+  Lay = 2
+}
+망각의 스프 = {
+  Require = {
+    마그마 코어 = {
+      Name = 마그마 코어
+      Number = 1
+    }
+    골렘 코어 = {
+      Name = 골렘 코어
+      Number = 1
+    }
+    모래 = {
+      Name = 모래
+      Number = 33
+    }
+    화염구 = {
+      Name = 화염구
+      Number = 54
+    }
+    데저트 코어 = {
+      Name = 데저트 코어
+      Number = 1
+    }
+    고블린 코어 = {
+      Name = 고블린 코어
+      Number = 1
+    }
+    슬라임 점액 = {
+      Name = 슬라임 점액
+      Number = 111
+    }
+    가죽 = {
+      Name = 가죽
+      Number = 7
+    }
+    고블린 피 = {
+      Name = 고블린 피
+      Number = 82
+    }
+  }
+  RequireGold = 50000
+  Name = 망각의 스프
+  Lay = 999999
+}
+강화 하락 방지권 = {
+  Require = {
+    금 = {
+      Name = 금
+      Number = 25
+    }
+    천 = {
+      Name = 천
+      Number = 50
+    }
+    다이아몬드 = {
+      Name = 다이아몬드
+      Number = 10
+    }
+  }
+  RequireGold = 10000
+  Name = 강화 하락 방지권
+  Lay = 999
+}
+부러진 선혈도 = {
+  Require = {
+    부러진 선혈도 파편 = {
+      Name = 부러진 선혈도 파편
+      Number = 10
+    }
+    철 = {
+      Name = 철
+      Number = 25
+    }
+  }
+  RequireGold = 5000
+  Name = 부러진 선혈도
+  Lay = 99
+}
+체력 포션(대) = {
+  Require = {
+    고블린 피 = {
+      Name = 고블린 피
+      Number = 25
+    }
+    슬라임 점액 = {
+      Name = 슬라임 점액
+      Number = 100
+    }
+  }
+  RequireGold = 500
+  Name = 체력 포션(대)
+  Lay = 3
+}
+태초의 암석 = {
+  Require = {
+    따스한 냉기 = {
+      Name = 따스한 냉기
+      Number = 10
+    }
+    돌 = {
+      Name = 돌
+      Number = 1000
+    }
+    눈부신 결정 = {
+      Name = 눈부신 결정
+      Number = 10
+    }
+    딱딱한 피부 = {
+      Name = 딱딱한 피부
+      Number = 10
+    }
+  }
+  RequireGold = 10000
+  Name = 태초의 암석
+  Lay = 8
+}
+고블린 코어 = {
+  Require = {
+    철 = {
+      Name = 철
+      Number = 2
+    }
+    고블린 피 = {
+      Name = 고블린 피
+      Number = 500
+    }
+  }
+  RequireGold = 500
+  Name = 고블린 코어
+  Lay = 7
+}
+텔레포트 기록서 = {
+  Require = {
+    마나석 = {
+      Name = 마나석
+      Number = 1
+    }
+    철 = {
+      Name = 철
+      Number = 500
+    }
+    다이아몬드 = {
+      Name = 다이아몬드
+      Number = 15
+    }
+  }
+  RequireGold = 50000
+  Name = 텔레포트 기록서
+  Lay = 99999999
+}
+마나 포션(대) = {
+  Require = {
+    모래 = {
+      Name = 모래
+      Number = 35
+    }
+    슬라임 점액 = {
+      Name = 슬라임 점액
+      Number = 100
+    }
+    고블린 피 = {
+      Name = 고블린 피
+      Number = 25
+    }
+  }
+  RequireGold = 750
+  Name = 마나 포션(대)
+  Lay = 6
+}
+체력 포션(소) = {
+  Require = {
+    고블린 피 = {
+      Name = 고블린 피
+      Number = 2
+    }
+    슬라임 점액 = {
+      Name = 슬라임 점액
+      Number = 5
+    }
+  }
+  RequireGold = 15
+  Name = 체력 포션(소)
+  Lay = 1
+}
+마나 스토리지 = {
+  Require = {
+    골렘 코어 = {
+      Name = 골렘 코어
+      Number = 1
+    }
+    마나석 = {
+      Name = 마나석
+      Number = 3
+    }
+  }
+  RequireGold = 50000
+  Name = 마나 스토리지
+  Lay = 999999999
+}
+마나 포션(중) = {
+  Require = {
+    모래 = {
+      Name = 모래
+      Number = 12
+    }
+    슬라임 점액 = {
+      Name = 슬라임 점액
+      Number = 30
+    }
+    고블린 피 = {
+      Name = 고블린 피
+      Number = 10
+    }
+  }
+  RequireGold = 180
+  Name = 마나 포션(중)
+  Lay = 5
+}
+에테르 = {
+  Require = {
+    마나석 = {
+      Name = 마나석
+      Number = 1
+    }
+    고블린 코어 = {
+      Name = 고블린 코어
+      Number = 1
+    }
+    마그마 코어 = {
+      Name = 마그마 코어
+      Number = 1
+    }
+    데저트 코어 = {
+      Name = 데저트 코어
+      Number = 1
+    }
+    골렘 코어 = {
+      Name = 골렘 코어
+      Number = 1
+    }
+    철 = {
+      Name = 철
+      Number = 50
+    }
+  }
+  RequireGold = 10000
+  Name = 에테르
+  Lay = 7
+}
+텔레포터 = {
+  Require = {
+    금 = {
+      Name = 금
+      Number = 25
+    }
+    고블린 코어 = {
+      Name = 고블린 코어
+      Number = 3
+    }
+    천 = {
+      Name = 천
+      Number = 10
+    }
+  }
+  RequireGold = 7500
+  Name = 텔레포터
+  Lay = 99999999
+}
+무언가 적혀진 양피지 = {
+  Require = {
+    마나석 = {
+      Name = 마나석
+      Number = 1
+    }
+    알수없는 종이 = {
+      Name = 알수없는 종이
+      Number = 1
+    }
+  }
+  RequireGold = 0
+  Name = 무언가 적혀진 양피지
+  Lay = 1099999999
+}
+용암 동굴 레이드 티켓 = {
+  Require = {
+    마그마 코어 = {
+      Name = 마그마 코어
+      Number = 1
+    }
+    가죽 = {
+      Name = 가죽
+      Number = 3
+    }
+    다이아몬드 = {
+      Name = 다이아몬드
+      Number = 1
+    }
+  }
+  RequireGold = 10000
+  Name = 용암 동굴 레이드 티켓
+  Lay = 10
+}
+마나 포션(소) = {
+  Require = {
+    모래 = {
+      Name = 모래
+      Number = 3
+    }
+    슬라임 점액 = {
+      Name = 슬라임 점액
+      Number = 10
+    }
+    고블린 피 = {
+      Name = 고블린 피
+      Number = 2
+    }
+  }
+  RequireGold = 25
+  Name = 마나 포션(소)
+  Lay = 4
+}
+--------------------------------------------------------------------------------
+
+Path: ReplicatedStorage.Module.Config.MeltItemConfig
+--------------------------------------------------------------------------------
+가죽 = {
+  Require = {
+    천 = {
+      Name = 천
+      Number = 4
+    }
+  }
+  RequireGold = 100
+  Name = 가죽
+  Lay = 1
+}
+--------------------------------------------------------------------------------
+
+Path: ReplicatedStorage.Module.Config.RaidConfig
+--------------------------------------------------------------------------------
+마력의 눈 = {
+  Name = 마력의 눈
+  Id = 7
+  Info = 마나 재생 속도가 2배 늘어납니다.
+  Require = {
+    조화석 = {
+      Name = 조화석
+      Number = 12
+    }
+    화염구 = {
+      Name = 화염구
+      Number = 50
+    }
+    에테르 = {
+      Name = 에테르
+      Number = 3
+    }
+  }
+  Lay = 7
+}
+럭셔리 모자 = {
+  Name = 럭셔리 모자
+  Id = 1
+  Info = 드롭량이 10% 증가합니다.
+  Require = {
+    심홍의 정수 = {
+      Name = 심홍의 정수
+      Number = 1
+    }
+    가죽 = {
+      Name = 가죽
+      Number = 15
+    }
+    천 = {
+      Name = 천
+      Number = 25
+    }
+  }
+  Lay = 1
+}
+강철 톱니바퀴 = {
+  Name = 강철 톱니바퀴
+  Id = 4
+  Info = 모든 스탯 + 10
+  Require = {
+    잿빛 심장석 = {
+      Name = 잿빛 심장석
+      Number = 1
+    }
+    심홍의 정수 = {
+      Name = 심홍의 정수
+      Number = 1
+    }
+    철 = {
+      Name = 철
+      Number = 500
+    }
+    황혼의 파편 = {
+      Name = 황혼의 파편
+      Number = 1
+    }
+    다이아몬드 = {
+      Name = 다이아몬드
+      Number = 25
+    }
+  }
+  Lay = 4
+}
+방탄복 = {
+  Name = 방탄복
+  Id = 3
+  Info = 방어력 스탯 + 25
+  Require = {
+    잿빛 심장석 = {
+      Name = 잿빛 심장석
+      Number = 1
+    }
+    철 = {
+      Name = 철
+      Number = 100
+    }
+    다이아몬드 = {
+      Name = 다이아몬드
+      Number = 10
+    }
+  }
+  Lay = 3
+}
+빙관 = {
+  Name = 빙관
+  Id = 11
+  Info = 마나코어의 재능을 자극해 마나코어 레벨당 스탯 배율을 +0.05배 만큼 더해줍니다.
+  Require = {
+    마력 정수 = {
+      Name = 마력 정수
+      Number = 1000
+    }
+    여왕의 빙핵 = {
+      Name = 여왕의 빙핵
+      Number = 1
+    }
+    마력 핵 = {
+      Name = 마력 핵
+      Number = 1
+    }
+    프로스티 정수 = {
+      Name = 프로스티 정수
+      Number = 100
+    }
+    영원의 서리결정 = {
+      Name = 영원의 서리결정
+      Number = 1
+    }
+    혹한의 결정 = {
+      Name = 혹한의 결정
+      Number = 1
+    }
+  }
+  Lay = 11
+}
+프로스티아 = {
+  Name = 프로스티아
+  Id = 10
+  Info = 마나 스탯 + 50
+  Require = {
+    한철 = {
+      Name = 한철
+      Number = 1
+    }
+    신비한 눈 = {
+      Name = 신비한 눈
+      Number = 333
+    }
+    프로스티 정수 = {
+      Name = 프로스티 정수
+      Number = 50
+    }
+    영원의 서리결정 = {
+      Name = 영원의 서리결정
+      Number = 1
+    }
+    혹한의 결정 = {
+      Name = 혹한의 결정
+      Number = 1
+    }
+  }
+  Lay = 10
+}
+프로스티 아머 = {
+  Name = 프로스티 아머
+  Id = 9
+  Info = 높은 추위 저항력을 가졌습니다. 프로스티아 지역에서도 잘 활동 하게 도와줍니다.
+  Require = {
+    털가죽 = {
+      Name = 털가죽
+      Number = 250
+    }
+    프로스티 정수 = {
+      Name = 프로스티 정수
+      Number = 3
+    }
+    조화석 = {
+      Name = 조화석
+      Number = 30
+    }
+    에테르 = {
+      Name = 에테르
+      Number = 1
+    }
+  }
+  Lay = 9
+}
+낚시대 = {
+  Name = 낚시대
+  Id = 6
+  Info = 처치시 500 골드를 받습니다.
+  Require = {
+    금 = {
+      Name = 금
+      Number = 1500
+    }
+    잿빛 심장석 = {
+      Name = 잿빛 심장석
+      Number = 2
+    }
+    가죽 = {
+      Name = 가죽
+      Number = 200
+    }
+    다이아몬드 = {
+      Name = 다이아몬드
+      Number = 100
+    }
+  }
+  Lay = 6
+}
+나비 넥타이 = {
+  Name = 나비 넥타이
+  Id = 2
+  Info = 판매 골드량이 10% 증가합니다.
+  Require = {
+    황혼의 파편 = {
+      Name = 황혼의 파편
+      Number = 1
+    }
+    천 = {
+      Name = 천
+      Number = 100
+    }
+  }
+  Lay = 2
+}
+보조 코어 = {
+  Name = 보조 코어
+  Id = 8
+  Info = 마나코어의 출력을 높여 마나 스탯의 효율이 5배 증가합니다.
+  Require = {
+    마나석 = {
+      Name = 마나석
+      Number = 1500
+    }
+    마력 정수 = {
+      Name = 마력 정수
+      Number = 250
+    }
+    에테르 = {
+      Name = 에테르
+      Number = 15
+    }
+    조화석 = {
+      Name = 조화석
+      Number = 50
+    }
+    심홍의 정수 = {
+      Name = 심홍의 정수
+      Number = 1
+    }
+  }
+  Lay = 8
+}
+생명 포식자 = {
+  Name = 생명 포식자
+  Id = 5
+  Info = 최대체력의 3.5% 만큼의 추가 데미지를 얻습니다.
+  Require = {
+    딱딱한 피부 = {
+      Name = 딱딱한 피부
+      Number = 50
+    }
+    마그마 코어 = {
+      Name = 마그마 코어
+      Number = 25
+    }
+    에테르 = {
+      Name = 에테르
+      Number = 1
+    }
+    골렘 코어 = {
+      Name = 골렘 코어
+      Number = 10
+    }
+    다이아몬드 = {
+      Name = 다이아몬드
+      Number = 50
+    }
+  }
+  Lay = 5
+}
+--------------------------------------------------------------------------------
+
+Path: ReplicatedStorage.Module.Config.StyleConfig
+--------------------------------------------------------------------------------
+고블린 키우기 = {
+  Color = 0, 0.666667, 0
+  ToolTip = 고블린 격노 스킬을 얻었을때 얻는 칭호
+  Name = 고블린 키우기
+}
+잘생긴 성우 = {
+  Color = 1, 0.666667, 0
+  ToolTip = 성우분께 지급되는 칭호
+  Name = 잘생긴 성우
+}
+게임 아티스트 = {
+  Color = 1, 0.666667, 1
+  ToolTip = 게임 아티스트 칭호
+  Name = 게임 아티스트
+}
+검술의 극치 = {
+  Color = 0.666667, 0.666667, 1
+  ToolTip = 연속베기, 선혈 슬래쉬, 일섬 스킬을 각성시켰을때 얻는 칭호
+  Name = 검술의 극치
+}
+더 높은 세계 = {
+  Color = 1, 0.666667, 1
+  ToolTip = 2차원에 도착한 플레이어에게 주는 칭호
+  Name = 더 높은 세계
+}
+개발자 = {
+  Color = 1, 0, 0
+  ToolTip = 게임 개발자면 얻을 수 있는 칭호
+  Name = 개발자
+}
+VIP = {
+  Color = 1, 1, 0
+  ToolTip = VIP 게임 패스를 구입한 플레이어에게 지급되는 칭호
+  Name = VIP
+}
+관리자 = {
+  Color = 0.333333, 1, 0.498039
+  ToolTip = 관리자에게 지급되는 칭호
+  Name = 관리자
+}
+VVIP = {
+  Color = 0, 0, 0
+  ToolTip = 누적 로벅스 사용량이 5천 이상인 플레이어에게 지급되는 칭호
+  Name = VVIP
+}
+1차원의 비밀 = {
+  Color = 0.333333, 1, 1
+  ToolTip = 1차원의 비밀을 푼 플레이어들에게 주는 칭호
+  Name = 1차원의 비밀
+}
+알파 플레이어 = {
+  Color = 1, 0.376471, 0.376471
+  ToolTip = 게임이 출시된지 별로 안됐을때 플레이를 하여 받는 칭호
+  Name = 알파 플레이어
+}
+--------------------------------------------------------------------------------
+
+Path: ReplicatedStorage.Module.Config.ArmorConfig
+--------------------------------------------------------------------------------
+이빨 목걸이 = {
+  Image = rbxassetid://72291550982169
+  Name = 이빨 목걸이
+  Id = 17
+  Price = 8000
+  Hp = 100
+  Armor = 15
+}
+다크 투구 = {
+  Name = 다크 투구
+  Id = 21
+  Price = 45000
+  Hp = 500
+  Armor = 0
+}
+여왕의 반지 = {
+  Name = 여왕의 반지
+  Id = 26
+  Price = 260000
+  Hp = 700
+  Armor = 70
+}
+피라미드 구슬 = {
+  Image = rbxassetid://135965239971399
+  Name = 피라미드 구슬
+  Id = 10
+  Price = 2100
+  Hp = 0
+  Armor = 8
+}
+고블린 갑옷 = {
+  Name = 고블린 갑옷
+  Id = 1
+  Price = 1000
+  Hp = 15
+  Armor = 1.5
+}
+무사 머리띠 = {
+  Image = rbxassetid://100811706094924
+  Name = 무사 머리띠
+  Id = 13
+  Price = 5670
+  Hp = 150
+  Armor = 1
+}
+샌드 허리띠 = {
+  Name = 샌드 허리띠
+  Id = 10
+  Price = 2750
+  Hp = 100
+  Armor = 0
+}
+다크 갑옷 = {
+  Name = 다크 갑옷
+  Id = 22
+  Price = 50000
+  Hp = 150
+  Armor = 50
+}
+다이아 반지 = {
+  Image = rbxassetid://125794839250331
+  Name = 다이아 반지
+  Id = 4
+  Price = 2000
+  Hp = 40
+  Armor = 3
+}
+태초의 눈 = {
+  Name = 태초의 눈
+  Id = 20
+  Price = 30000
+  Hp = 300
+  Armor = 15
+}
+고블린 발찌 = {
+  Name = 고블린 발찌
+  Id = 11
+  Price = 500
+  Hp = 5
+  Armor = 0
+}
+눈꽃 브로치 = {
+  Name = 눈꽃 브로치
+  Id = 16
+  Price = 7200
+  Hp = 70
+  Armor = 15
+}
+파라다이스 영혼체 = {
+  Name = 파라다이스 영혼체
+  Id = 24
+  Price = 100000
+  Hp = 1000
+  Armor = 0
+}
+무사 삿갓 = {
+  Image = rbxassetid://72018972354757
+  Name = 무사 삿갓
+  Id = 23
+  Price = 75000
+  Hp = 700
+  Armor = 0
+}
+마그마 펜던트 = {
+  Name = 마그마 펜던트
+  Id = 5
+  Price = 3000
+  Hp = 60
+  Armor = 5
+}
+빛의 목걸이 = {
+  Name = 빛의 목걸이
+  Id = 19
+  Price = 25000
+  Hp = 400
+  Armor = 0
+}
+무사 깃발 = {
+  Name = 무사 깃발
+  Id = 14
+  Price = 6300
+  Hp = 100
+  Armor = 10
+}
+마그마 브로치 = {
+  Name = 마그마 브로치
+  Id = 7
+  Price = 2500
+  Hp = 50
+  Armor = 4.4
+}
+오니 가면 = {
+  Image = rbxassetid://86363981798886
+  Name = 오니 가면
+  Id = 15
+  Price = 15000
+  Hp = 300
+  Armor = 0
+}
+미라 목도리 = {
+  Image = rbxassetid://119993590675802
+  Name = 미라 목도리
+  Id = 9
+  Price = 2100
+  Hp = 80
+  Armor = 0
+}
+아르카나 브로치 = {
+  Name = 아르카나 브로치
+  Id = 25
+  Price = 200000
+  Hp = 600
+  Armor = 60
+}
+마그마 보주 = {
+  Image = rbxassetid://78335216183517
+  Name = 마그마 보주
+  Id = 12
+  Price = 5000
+  Hp = 50
+  Armor = 10
+}
+슬라임 귀고리 = {
+  Image = rbxassetid://101951455796961
+  Name = 슬라임 귀고리
+  Id = 6
+  Price = 800
+  Hp = 15
+  Armor = 0
+}
+타이탄 망토 = {
+  Image = rbxassetid://71653240879956
+  Name = 타이탄 망토
+  Id = 18
+  Price = 25000
+  Hp = 250
+  Armor = 10
+}
+샌드 귀고리 = {
+  Name = 샌드 귀고리
+  Id = 8
+  Price = 1000
+  Hp = 38
+  Armor = 0
+}
+돌 반지 = {
+  Image = rbxassetid://139439907632708
+  Name = 돌 반지
+  Id = 2
+  Price = 750
+  Hp = 5
+  Armor = 1
+}
+금 반지 = {
+  Image = rbxassetid://85190793059448
+  Name = 금 반지
+  Id = 3
+  Price = 1250
+  Hp = 25
+  Armor = 1.5
+}
+--------------------------------------------------------------------------------
+
+Path: ReplicatedStorage.Module.Config.WeaponConfig
+--------------------------------------------------------------------------------
+냉기의 검 = {
+  Name = 냉기의 검
+  Cool = 0.5
+  Id = 16
+  UpgradePrice = 1900
+  Range = 5.5
+  Damage = 69
+}
+급사의 파훼 = {
+  Name = 급사의 파훼
+  Cool = 0.7
+  Id = 28
+  UpgradePrice = 11500
+  Range = 9
+  Damage = 220
+}
+선혈도 = {
+  Name = 선혈도
+  Cool = 0.6
+  Id = 14
+  UpgradePrice = 2500
+  Range = 6
+  Damage = 85
+}
+데저트의 전설 = {
+  Name = 데저트의 전설
+  Cool = 0.8
+  Id = 10
+  UpgradePrice = 1000
+  Range = 6
+  Damage = 46
+}
+맹세의 검 = {
+  Name = 맹세의 검
+  Cool = 0.7
+  Id = 8
+  UpgradePrice = 650
+  Range = 5.5
+  Damage = 34
+}
+프로스트론 = {
+  Name = 프로스트론
+  Cool = 0.8
+  Id = 29
+  UpgradePrice = 14000
+  Range = 10
+  Damage = 260
+}
+용화도 = {
+  Name = 용화도
+  Cool = 0.6
+  Id = 27
+  UpgradePrice = 12500
+  Range = 9
+  Damage = 230
+}
+벚꽃도 = {
+  Name = 벚꽃도
+  Cool = 0.7
+  Id = 26
+  UpgradePrice = 12500
+  Range = 8
+  Damage = 190
+}
+미라 학살자 = {
+  Name = 미라 학살자
+  Cool = 0.5
+  Id = 9
+  UpgradePrice = 800
+  Range = 4.5
+  Damage = 29
+}
+겨울성의 재보 = {
+  Name = 겨울성의 재보
+  Cool = 0.8
+  Id = 21
+  UpgradePrice = 5000
+  Range = 8
+  Damage = 135
+}
+[DEV] 미드나이트 천화의낫 = {
+  Name = [DEV] 미드나이트 천화의낫
+  Cool = 0.01
+  Id = 15
+  UpgradePrice = 100000000
+  Range = 20
+  Damage = 1
+}
+저주혈검 = {
+  Name = 저주혈검
+  Cool = 0.65
+  Id = 24
+  UpgradePrice = 10000
+  Range = 7
+  Damage = 165
+}
+다크 파이어 = {
+  Name = 다크 파이어
+  Cool = 0.7
+  Id = 23
+  UpgradePrice = 7500
+  Range = 8
+  Damage = 140
+}
+[DEV] 산나비 사슬팔 = {
+  Name = [DEV] 산나비 사슬팔
+  Cool = 1.2
+  Id = 22
+  UpgradePrice = 100000000
+  Range = 15
+  Damage = 7500
+}
+고블린의 분노 = {
+  Name = 고블린의 분노
+  Cool = 0.9
+  Id = 6
+  UpgradePrice = 200
+  Range = 7.5
+  Damage = 20
+}
+툰드라의 기회 = {
+  Name = 툰드라의 기회
+  Cool = 0.7
+  Id = 17
+  UpgradePrice = 2150
+  Range = 6
+  Damage = 74
+}
+저주받은 눈 = {
+  Name = 저주받은 눈
+  Cool = 0.6
+  Id = 20
+  UpgradePrice = 3000
+  Range = 6.5
+  Damage = 100
+}
+강철 대검 = {
+  Name = 강철 대검
+  Cool = 1
+  Id = 5
+  UpgradePrice = 500
+  Range = 7
+  Damage = 28
+}
+카타나 = {
+  Name = 카타나
+  Cool = 0.6
+  Id = 13
+  UpgradePrice = 1650
+  Range = 5.5
+  Damage = 62
+}
+골렘 파괴자 = {
+  Name = 골렘 파괴자
+  Cool = 0.4
+  Id = 11
+  UpgradePrice = 1200
+  Range = 5.3
+  Damage = 39
+}
+철 검 = {
+  Name = 철 검
+  Cool = 0.8
+  Id = 3
+  UpgradePrice = 220
+  Range = 5
+  Damage = 16
+}
+샌드 단검 = {
+  Name = 샌드 단검
+  Cool = 0.3
+  Id = 7
+  UpgradePrice = 450
+  Range = 3.5
+  Damage = 12.5
+}
+여명의 손길 = {
+  Name = 여명의 손길
+  Cool = 0.7
+  Id = 19
+  UpgradePrice = 2800
+  Range = 6.5
+  Damage = 95
+}
+마그마 대검 = {
+  Name = 마그마 대검
+  Cool = 0.7
+  Id = 12
+  UpgradePrice = 1500
+  Range = 6
+  Damage = 57
+}
+일렉트릭 아이서 = {
+  Name = 일렉트릭 아이서
+  Cool = 0.9
+  Id = 18
+  UpgradePrice = 2500
+  Range = 6.3
+  Damage = 90
+}
+왕의 검 = {
+  Name = 왕의 검
+  Cool = 0.7
+  Id = 4
+  UpgradePrice = 350
+  Range = 5.2
+  Damage = 20
+}
+나무 검 = {
+  Name = 나무 검
+  Cool = 0.7
+  Id = 1
+  UpgradePrice = 100
+  Range = 4
+  Damage = 10
+}
+돌 검 = {
+  Name = 돌 검
+  Cool = 0.7
+  Id = 2
+  UpgradePrice = 150
+  Range = 4.5
+  Damage = 12
+}
+천멸추 = {
+  Name = 천멸추
+  Cool = 1.2
+  Id = 25
+  UpgradePrice = 10000
+  Range = 11
+  Damage = 180
+}
+--------------------------------------------------------------------------------
+
+Path: ReplicatedStorage.Module.Config.SkillConfig
+--------------------------------------------------------------------------------
+고블린의 격노 = {
+  Passive = false
+  Name = 고블린의 격노
+  Lay = 9999
+  Id = 12
+  Mana = 100
+  Info = 왜인진 몰라도 고블린을 소환할수있게 됐습니다. (체력 50 데미지 10) 고블린 처치당 0.1%만큼 소환하는 고블린이 강해지고 0.01%만큼 커집니다
+  Cool = 60
+}
+고무 피부 = {
+  Lay = 8
+  EvolutionInfo = 차가운 공간에서 피부는 한층 진화했습니다.. 동상,화염에 면역입니다
+  Id = 9
+  EvolutionName = 절대 피부
+  Passive = true
+  Name = 고무 피부
+  ManaStone = 7
+  Evolution = true
+  Info = 화상에 면역이 됩니다!!
+  Mana = 0
+  Cool = 0
+}
+알 수 없음 = {
+  Lay = 10
+  EvolutionInfo = 보이지 않는것들이 보이기 시작했습니다..
+  Id = 11
+  EvolutionName = 신비한 눈
+  Passive = true
+  Name = 알 수 없음
+  ManaStone = 10
+  Evolution = true
+  Info = ???
+  Mana = 0
+  Cool = 0
+}
+일섬 = {
+  EvolutionName2 = 벚화섬
+  Lay = 6
+  EvolutionInfo = 일섬을 5천번 내지르며 일섬이 진화했습니다. 빛과 같은 속도로 돌진하여 베어냅니다. 데미지의 700% (100%확률로 출혈)
+  Id = 6
+  EvolutionName = 멸섬
+  Evolution = true
+  Passive = false
+  Name = 일섬
+  ManaStone = 5
+  Info = 매우 빠른속도로 돌진하며 베어냅니다. 데미지의 350% (30%확률로 출혈)
+  EvolutionInfo2 = 진정한 스킬의 원본을 찾았습니다. 또한 원래 배운 스킬의 장점까지 합쳐졌습니다(낮은 마나 소모). 데미지의 1000% (100%확률로 출혈) 스킬에 맞은적에게 표식을 남긴후 터트립니다.(데미지의 500%)
+  Mana = 50
+  Cool = 12
+}
+일점 집중 = {
+  Lay = 11
+  EvolutionInfo = 마나를 이용한 응용법을 깨달았습니다. 공격을 일점에 압축 시켜 찌른후 3초뒤 피해를 입은적의 몸속에서 마나가 폭발합니다.(폭발 시 가진 마나 10% X 25) 데미지
+  Id = 14
+  EvolutionName = 일점 폭발
+  Passive = false
+  Name = 일점 집중
+  ManaStone = 10
+  Evolution = true
+  Info = 공격을 일점에 압축 시켜 찌릅니다. 데미지의 500%
+  Mana = 200
+  Cool = 5
+}
+광명 = {
+  Lay = 9
+  EvolutionInfo = 마나를 대량으로 사용하며 효율적인 방법을 터득했습니다.(범위 증가). (남은 마나의 50%를 사용합니다.) 데미지: (사용마나 X 10)
+  Id = 10
+  EvolutionName = 광천
+  Passive = false
+  Name = 광명
+  ManaStone = 7
+  Evolution = true
+  Info = 마나를 충돌시켜 엄청난 빛을 발산합니다.(남은 마나의 50%를 사용합니다.) 데미지: (사용마나 X 5)
+  Mana = 0
+  Cool = 5
+}
+검기 = {
+  EvolutionName2 = 극혈참
+  Lay = 16
+  EvolutionInfo = 강력한 검기를 형성해 날립니다 좀 더 정교하게 스킬을 다룰수 있게 되었습니다. 데미지의 750%
+  Id = 19
+  EvolutionName = 혈참
+  Evolution = true
+  Passive = false
+  Name = 검기
+  ManaStone = 100
+  Info = 검기를 형성해 날립니다. 아직 잘 활용하지 못하는것 같습니다.  데미지의 100%
+  EvolutionInfo2 = 혈참이 몹들의 피를 흡수해 극혈참이 되었습니다 좀 더 완벽하게 스킬을 다룰수있게 되었습니다. 데미지의 1350%
+  Mana = 1000
+  Cool = 7
+}
+냉염 = {
+  Passive = true
+  Name = 냉염
+  Lay = 99
+  Id = 7
+  Mana = 0
+  Info = 특별한 상황에서 태어난 저온의 화염 잘 꺼지지 않습니다 (이동속도 저하)(15틱 지속). 공격력 : 1틱당 (5 + 마나스탯 X 1)Dmg
+  Cool = 0
+}
+화염 = {
+  Lay = 2
+  EvolutionInfo = 화염이 특수한 열기를 흡수해 진화했습니다. 공격에 염화속성이 추가됩니다(5틱 지속). 공격력 : 1틱당 (5 + 마나스탯 X 3)Dmg
+  Id = 2
+  EvolutionName = 염화
+  Passive = true
+  Name = 화염
+  ManaStone = 2
+  Evolution = true
+  Info = 공격에 화염속성이 추가됩니다(5틱 지속). 공격력 : 1틱당 (5 + 마나스탯 X 1)Dmg
+  Mana = 0
+  Cool = 0
+}
+회전참수 = {
+  Lay = 12
+  EvolutionInfo = 회전하며 주위적을 당긴 후에 회전하며 공격합니다. 데미지의 1000%(공중의 뜸 1초)
+  Id = 15
+  EvolutionName = 흡풍월참
+  Passive = false
+  Name = 회전참수
+  ManaStone = 25
+  Evolution = true
+  Info = 회전하며 모든 방향을 공격합니다. 데미지의 700%(공중의 뜸 1초) 
+  Mana = 250
+  Cool = 7
+}
+경질화 = {
+  Lay = 3
+  EvolutionInfo = 경질화의 극한. 방어력 스탯이 50 상승합니다(출혈에 걸리지 않습니다!)
+  Id = 3
+  EvolutionName = 초경질
+  Passive = true
+  Name = 경질화
+  ManaStone = 1
+  Evolution = true
+  Info = 방어력 스탯이 25 상승합니다
+  Mana = 0
+  Cool = 0
+}
+내려찍기 = {
+  Lay = 1
+  EvolutionInfo = 죽음의 경계속에서 깨달은 공격입니다. 땅을 내리찍어 공격후 세 방향으로 쪼개져 공격. 공격력 : 최대체력 35% + 데미지 + 25% (공중에 뜸 1초)
+  Id = 1
+  EvolutionName = 그라운드 크래셔
+  Passive = false
+  Name = 내려찍기
+  ManaStone = 1
+  Evolution = true
+  Info = 땅을 내려찍어 공격합니다. 공격력 : 최대체력 25% + 데미지 + 10% (공중에 뜸 1초)
+  Mana = 25
+  Cool = 8
+}
+아이스 픽 = {
+  EvolutionName2 = 빙추
+  Lay = 15
+  EvolutionInfo = 많은 마나로 인해 얼음이 적과 닿았을때 폭발하여서도 데미지를 줍니다. (마나 5% 소모) 데미지: (사용마나 X 15), 폭발데미지 : (사용마나 X 5)
+  Id = 18
+  EvolutionName = 아이스 붐
+  Evolution = true
+  Passive = false
+  Name = 아이스 픽
+  ManaStone = 50
+  Info = 마나로 얼음을 만들어 쏘아냅니다. (마나 5% 소모) 데미지: (사용마나 X 15)
+  EvolutionInfo2 = 매우 밀도 높은 마나로 얼음에 유도효과가 생겼으며 유지시간이 대폭 늘어났습니다. 마나 5% 소모) 데미지: (사용마나 X 15), 폭발데미지 : (사용마나 X 5)
+  Mana = 0
+  Cool = 3
+}
+마나 감지 = {
+  Lay = 90000
+  EvolutionInfo = 몸 내부의 마나를 순환시켜 마나코어로 보냅니다. (매 초 5% 마나 소모) 소모된 마나의 0.5퍼센트 만큼이 코어에 들어갑니다.
+  Id = 13
+  EvolutionName = 마나 순환
+  Passive = false
+  Name = 마나 감지
+  ManaStone = 10
+  Evolution = true
+  Info = 공기중의 마나를 느낍니다.. 아직 잘 모르겠습니다..(매 초 5% 마나 소모)
+  Mana = 0
+  Cool = 1
+}
+채굴의 정석 = {
+  Lay = -1
+  Passive = true
+  Name = 채굴의 정석
+  ManaStone = 1
+  Id = 17
+  Mana = 0
+  Info = 광석에 가하는 피해량 +100%
+  Cool = 0
+}
+냉기 = {
+  Lay = 7
+  Passive = true
+  Name = 냉기
+  ManaStone = 3
+  Id = 8
+  Mana = 0
+  Info = 공격할때 (1+ 마나스탯 X 0.5)% 확률로 동상을 입힙니다(10초 지속). (동상이 풀리지않고 한번에 5번 맞을경우 빙결 1초)
+  Cool = 0
+}
+선혈 슬래쉬 = {
+  EvolutionName2 = 연벚참
+  Lay = 5
+  EvolutionInfo = 베고 또 베어 도달한 경지 검술의 극의 입니다. 모든것을 멸해버릴 기술입니다. 1회당 : 데미지 55% (5%확률로 출혈)
+  Id = 5
+  EvolutionName = 선혈참멸
+  Evolution = true
+  Passive = false
+  Name = 선혈 슬래쉬
+  ManaStone = 5
+  Info = 넓은 범위의 전방을 빠르게 7번 베어냅니다. 1회당 : 데미지 45% (3%확률로 출혈)
+  EvolutionInfo2 = 진정한 스킬의 원본을 찾았습니다. 또한 원래 배운 스킬의 장점까지 합쳐졌습니다(낮은 마나 소모). 1회당 : 데미지 70% (10%확률로 출혈) 마지막에 폭발시켜 넉백시킵니다.
+  Mana = 35
+  Cool = 9
+}
+연속베기 = {
+  Lay = 4
+  EvolutionInfo = 연속베기를 계속 내지르며 좀 더 날카롭고 빨라졌습니다. 하지만 그 사무라이 에겐 못미칩니다.. 1회당 : 데미지 40% (2%확률로 출혈)
+  Id = 4
+  EvolutionName = 난사
+  Passive = false
+  Name = 연속베기
+  ManaStone = 3
+  Evolution = true
+  Info = 전방을 빠르게 7번 베어냅니다. 1회당 : 데미지 35% (1%확률로 출혈)
+  Mana = 30
+  Cool = 6
+}
+낙화참 = {
+  Lay = 14
+  Passive = false
+  Name = 낙화참
+  ManaStone = 50
+  Id = 16
+  Mana = 500
+  Info = 작은 참격들을 빠르게 날려보냅니다. 한틱당 데미지의 40%
+  Cool = 12
+}
+--------------------------------------------------------------------------------
+
+Path: ReplicatedStorage.Module.Config.ItemConfig
+--------------------------------------------------------------------------------
+한철 = {
+  SellGold = 5000000
+  Image = rbxassetid://84596379254322
+  Name = 한철
+  NotQuest = true
+  NotBuy = true
+  Info = 극한의 한기가 철에 스며들어 엄청난 강도를 자랑합니다. 좋은 무기재료가 될것같습니다.
+}
+금 = {
+  SellGold = 200
+  Image = rbxassetid://136416680151717
+  Name = 금
+  Info = 금 입니다. 귀중한 아이템에 자주 사용됩니다.
+}
+용력석 = {
+  SellGold = 3000000
+  Image = rbxassetid://85439287075300
+  Name = 용력석
+  NotQuest = true
+  Mana = 100000
+  NotBuy = true
+  Info = 용의 기운이 담긴 광석입니다. 아주 희귀해요!!
+}
+알파 플레이어 증표 = {
+  NotBuy = true
+  Name = 알파 플레이어 증표
+  Info = 게임 출시가 얼마 안됐을때 나눠준 증표(이걸 가지고 있는 당신은 초기 유저)
+}
+체력 포션(대) = {
+  Info = 사용시 체력 15% 회복
+  Image = rbxassetid://137635253214218
+  Name = 체력 포션(대)
+  Active = true
+}
+파라다이스 수장의 인정 = {
+  Image = rbxassetid://136938425229046
+  NotBuy = true
+  Name = 파라다이스 수장의 인정
+  Info = 파라다이스 수장의 인정입니다. 당신은 강하군요!
+}
+화염구 = {
+  SellGold = 75
+  Image = rbxassetid://115556999161092
+  Name = 화염구
+  Info = 마그마 블래스터가 드롭하는 화염 구체 입니다.
+}
+텔레포트 기록서 = {
+  Name = 텔레포트 기록서
+  Active = true
+  Info = 텔레포트 할 위치를 기록해둡니다 아이템[텔레포터]가 있어야 텔레포트를 할수있습니다.
+  NotUse = true
+  NotRaid = true
+}
+마나 포션(대) = {
+  Info = 사용시 마나 15% 회복
+  Image = rbxassetid://118860918739162
+  Name = 마나 포션(대)
+  Active = true
+}
+10M 골드 자루 = {
+  SellGold = 10000000
+  Image = rbxassetid://100274877952244
+  Name = 10M 골드 자루
+  NotQuest = true
+  NotBuy = true
+  Info = 10M 골드가 담긴 자루입니다.
+  NotX = true
+}
+여왕의 빙핵 = {
+  SellGold = 3000000
+  Image = rbxassetid://85414817249953
+  Name = 여왕의 빙핵
+  NotQuest = true
+  NotBuy = true
+  Info = 여왕의 몸속에만 존재하던 마력 집합체 입니다. 여왕의 빙속성 재능과 관련있어 보입니다.
+}
+영원의 서리결정 = {
+  SellGold = 3000000
+  Image = rbxassetid://80787697467732
+  Name = 영원의 서리결정
+  NotQuest = true
+  NotBuy = true
+  Info = 절대 녹지않는 영원히 존재하던 서리 결정입니다.
+}
+황혼의 파편 = {
+  SellGold = 30000
+  Image = rbxassetid://108897819891704
+  Name = 황혼의 파편
+  NotQuest = true
+  NotBuy = true
+  Info = 신비로운 힘이 담겨있습니다. 아직 알수없습니다.
+}
+모래 = {
+  SellGold = 5
+  Image = rbxassetid://137713954567510
+  Name = 모래
+  Info = 아주 흔한 모래 입니다.
+}
+천 = {
+  SellGold = 50
+  Image = rbxassetid://119275803014301
+  Name = 천
+  Info = 잘 찢어지지 않는 신비한 천 입니다.
+}
+로벅스 = {
+  NotBuy = true
+  Name = 로벅스
+  Info = 게임패스 상점에서 개당 1로벅스로 구입할수있는 로벅스 아이템 입니다.
+}
+다이아몬드 = {
+  SellGold = 2500
+  Image = rbxassetid://135582820651670
+  Name = 다이아몬드
+  Info = 다이아몬드 입니다. 좋은 무기에는 필수로 들어가는 아이템 입니다.
+}
+마력 정수 = {
+  SellGold = 50000
+  Image = rbxassetid://101870569554005
+  Name = 마력 정수
+  NotSell = true
+  NotQuest = true
+  Mana = 1250
+  NotBuy = true
+  Info = 마력의 정수들만이 녹아들어가 결정을 이루었습니다.
+}
+망각의 스프 = {
+  Info = 사용시 스탯을 리셋
+  Image = rbxassetid://123347514409527
+  Name = 망각의 스프
+  Active = true
+}
+태초의 전기 = {
+  SellGold = 50000
+  Image = rbxassetid://75452760075528
+  Name = 태초의 전기
+  Info = 태초부터 존재했던 전기 입니다.
+}
+골렘 코어 = {
+  SellGold = 25000
+  Image = rbxassetid://85087565538038
+  Name = 골렘 코어
+  Info = 골렘의 중심에 박혀있는 코어입니다. 골렘 유형 몹에게 낮은 확률로 드롭됩니다.
+}
+태초의 암석 = {
+  SellGold = 50000
+  Image = rbxassetid://113218570025402
+  Name = 태초의 암석
+  NotQuest = true
+  NotBuy = true
+  Info = 태초부터 존재했던 암석입니다
+}
+고블린 코어 = {
+  SellGold = 3000
+  Image = rbxassetid://95404353852312
+  Name = 고블린 코어
+  Info = 고블린 유형 몹을 처지했을때 낮은 확률로 얻을수 있는 아이템 입니다
+}
+알수없는 종이 = {
+  SellGold = 1
+  Image = rbxassetid://96331899026344
+  Name = 알수없는 종이
+  NotQuest = true
+  NotBuy = true
+  Info = 무언인가 적혀있습니다. 이해하지 못했습니다.
+}
+따스한 냉기 = {
+  SellGold = 4000
+  Image = rbxassetid://128666401901711
+  Name = 따스한 냉기
+  Info = 따듯한데.. 차갑습니다.. 이런 물질을 또 만들수 있을까요?
+}
+예티의 이빨 = {
+  SellGold = 140
+  Image = rbxassetid://114741313773389
+  Name = 예티의 이빨
+  Info = 설원에 살고있는 예티의 이빨입니다.
+}
+눈부신 결정 = {
+  SellGold = 3000
+  Image = rbxassetid://117736807760942
+  Name = 눈부신 결정
+  Info = 눈이 부셔 잘 보이지 않습니다. 신성력을 가지고 있습니다.
+}
+마나 스토리지 = {
+  Info = 만약 마나가 가득 차 있다면, 보유한 마나를 전부 스토리지에 저장합니다. 아니라면 스토리지에 저장된 마나를 꺼내옵니다.(최대 상한 50K)
+  NotUse = true
+  Name = 마나 스토리지
+  Active = true
+}
+프로스티 정수 = {
+  SellGold = 50000
+  Image = rbxassetid://101038694253783
+  Name = 프로스티 정수
+  NotSell = true
+  NotQuest = true
+  Mana = 15500
+  NotBuy = true
+  Info = 마력과 겨울의 묘리가 담겨있습니다. 좋은 무기가 될수도, 좋은 마나자원이 될수도 있을것같습니다.
+}
+텔레포터 = {
+  Image = rbxassetid://89185468314421
+  Name = 텔레포터
+  Active = true
+  Info = 마나50을 사용하여 기록된 위치로 텔레포트 합니다. 아이템[텔레포트 기록서]로 기록하지 않으면 텔레포트를 사용할수 없습니다.(쿨타임 60초)
+  NotUse = true
+  NotRaid = true
+}
+겨울 여왕 레이드 티켓 = {
+  SellGold = 10000
+  Image = rbxassetid://127410830248310
+  Name = 겨울 여왕 레이드 티켓
+  NotSell = true
+  NotQuest = true
+  NotBuy = true
+  Info = 겨울 여왕 레이드에 필요한 티켓입니다.
+}
+독니 = {
+  SellGold = 200
+  Image = rbxassetid://106161978351144
+  Name = 독니
+  Info = 맹독성 이빨입니다.
+}
+간이 공간 텔레포터 = {
+  Name = 간이 공간 텔레포터
+  Active = true
+  Info = 만약 1차원이라면 2차원으로, 2차원이라면 1차원으로 즉시 이동할수있습니다.
+  NotUse = true
+  NotRaid = true
+}
+신비한 눈 = {
+  SellGold = 100
+  Image = rbxassetid://87672796462062
+  Name = 신비한 눈
+  Info = 절대 녹지 않는 신비한 눈
+}
+마나 포션(소) = {
+  Info = 사용시 마나 3% 회복
+  Image = rbxassetid://135788031843688
+  Name = 마나 포션(소)
+  Active = true
+}
+태초의 광물 = {
+  SellGold = 100000
+  Image = rbxassetid://106275909226332
+  Name = 태초의 광물
+  Info = 태초의 광물 입니다.
+}
+마력 핵 = {
+  SellGold = 50000
+  Image = rbxassetid://99387010066860
+  Name = 마력 핵
+  NotSell = true
+  NotQuest = true
+  Mana = 1500000
+  NotBuy = true
+  Info = 마나코어 75레벨 이상의 존재가 죽었을때 드롭되는 아주 희귀한 아이템입니다.
+}
+혹한의 결정 = {
+  SellGold = 3000000
+  Image = rbxassetid://128043709612794
+  Name = 혹한의 결정
+  NotQuest = true
+  NotBuy = true
+  Info = 혹한의 기온과 환경이 만들어낸 결정입니다.
+}
+[+]마나 스토리지 = {
+  Info = 만약 마나가 가득 차 있다면, 보유한 마나를 전부 스토리지에 저장합니다. 아니라면 스토리지에 저장된 마나를 꺼내옵니다.(최대 상한 50M)
+  NotUse = true
+  Name = [+]마나 스토리지
+  Active = true
+}
+고블린 피 = {
+  SellGold = 10
+  Image = rbxassetid://73445839802609
+  Name = 고블린 피
+  Info = 고블린의 피 입니다.
+}
+황금 망각의 스프 = {
+  Image = rbxassetid://121113046731989
+  Name = 황금 망각의 스프
+  Active = true
+  NotUse = true
+  Info = 사용시 스탯을 리셋 소모되지 않습니다!
+}
+마그마 코어 = {
+  SellGold = 10000
+  Image = rbxassetid://140290802243643
+  Name = 마그마 코어
+  Info = 용암 골렘에게 드롭되는 코어 유형 아이템 입니다.
+}
+돌 = {
+  SellGold = 16
+  Image = rbxassetid://82969884197563
+  Name = 돌
+  Info = 그냥 돌 입니다.
+}
+무언가 적혀진 양피지 = {
+  SellGold = 100
+  Image = rbxassetid://82675621413281
+  Name = 무언가 적혀진 양피지
+  NotQuest = true
+  NotBuy = true
+  Info = 어딘가에서 사용이 될것같습니다..
+}
+데저트 코어 = {
+  SellGold = 7500
+  Image = rbxassetid://106931893149380
+  Name = 데저트 코어
+  Info = 사막 몬스터에게 드롭되는 코어 유형 아이템 입니다.
+}
+늑대 이빨 = {
+  SellGold = 6500
+  Image = rbxassetid://110256466940148
+  Name = 늑대 이빨
+  Info = 늑대의 이빨입니다. 강철보다 단단한것같아요.
+}
+10K 골드 자루 = {
+  SellGold = 10000
+  Image = rbxassetid://107532468061691
+  Name = 10K 골드 자루
+  NotQuest = true
+  NotBuy = true
+  Info = 10K 골드가 담긴 자루입니다.
+  NotX = true
+}
+용암 동굴 레이드 티켓 = {
+  SellGold = 10000
+  Image = rbxassetid://87082061703991
+  Name = 용암 동굴 레이드 티켓
+  NotSell = true
+  NotQuest = true
+  NotBuy = true
+  Info = 용암 동굴 레이드에 필요한 티켓입니다.
+}
+부러진 칼날 = {
+  SellGold = 1000
+  Image = rbxassetid://119687382643771
+  Name = 부러진 칼날
+  Info = 무사들의 부러진 칼의 날 입니다.
+}
+마나 포션(중) = {
+  Info = 사용시 마나 8% 회복
+  Image = rbxassetid://103933419440265
+  Name = 마나 포션(중)
+  Active = true
+}
+저주 = {
+  SellGold = 2000
+  Image = rbxassetid://113786672334351
+  Name = 저주
+  Info = 저주가 뭉쳐서 물질이 되었습니다. 저주의 상극은 신성력 입니다
+}
+태초의 빛 = {
+  SellGold = 75000
+  Image = rbxassetid://120028916364991
+  Name = 태초의 빛
+  Info = 태초에 태어난 빛 입니다.
+}
+부러진 선혈도 = {
+  SellGold = 35000
+  Image = rbxassetid://96207591749800
+  Name = 부러진 선혈도
+  NotBuy = true
+  Info = 어느 사무라이의 부러진 검
+}
+체력 포션(중) = {
+  Info = 사용시 체력 8% 회복
+  Image = rbxassetid://121266740600462
+  Name = 체력 포션(중)
+  Active = true
+}
+마나석 = {
+  SellGold = 50000
+  Image = rbxassetid://109598582259334
+  Name = 마나석
+  NotSell = true
+  NotQuest = true
+  Mana = 100
+  Info = 아주 깊은곳에서 발견되는 마나가 가득 스며 만들어진 수정 입니다.
+}
+체력 포션(소) = {
+  Info = 사용시 체력 3% 회복
+  Image = rbxassetid://120135373758111
+  Name = 체력 포션(소)
+  Active = true
+}
+잊힘의 스프 = {
+  Info = 장착한 스킬만을 잊어 먹습니다. 조심하세요!
+  Name = 잊힘의 스프
+  Active = true
+}
+사암 = {
+  SellGold = 66
+  Image = rbxassetid://85104092289351
+  Name = 사암
+  Info = 피라미드 근처에서 발견되는 사암 입니다.
+}
+슬라임 점액 = {
+  SellGold = 7
+  Image = rbxassetid://94186208614251
+  Name = 슬라임 점액
+  Info = 슬라임의 점액 입니다.
+}
+가죽 = {
+  SellGold = 500
+  Image = rbxassetid://95157611064699
+  Name = 가죽
+  Info = 정말 질긴 가죽 입니다.
+}
+강화 하락 방지권 = {
+  Image = rbxassetid://102304436185534
+  Name = 강화 하락 방지권
+  Info = 강화가 실패해도 강화가 하락하지 않게 해줍니다. (1회 사용시 삭제)
+}
+부러진 선혈도 파편 = {
+  SellGold = 2500
+  Image = rbxassetid://102308710606209
+  Name = 부러진 선혈도 파편
+  NotBuy = true
+  Info = 부러진 선혈도의 파편입니다.
+}
+철 = {
+  SellGold = 35
+  Image = rbxassetid://82684342892525
+  Name = 철
+  Info = 철 입니다. 제작시에 중요 자원으로 자주 쓰입니다.
+}
+심홍의 정수 = {
+  SellGold = 30000
+  Image = rbxassetid://117721911144933
+  Name = 심홍의 정수
+  NotQuest = true
+  NotBuy = true
+  Info = 고대의 생명력을 머금고 있습니다.
+}
+딱딱한 피부 = {
+  SellGold = 2000
+  Image = rbxassetid://82828511014399
+  Name = 딱딱한 피부
+  Info = 엄청 딱딱한 피부입니다. 불에도 타지 않아요!
+}
+잿빛 심장석 = {
+  SellGold = 30000
+  Image = rbxassetid://137134384722982
+  Name = 잿빛 심장석
+  NotQuest = true
+  NotBuy = true
+  Info = 용암의 화신 골렘의 핵심입니다
+}
+에테르 = {
+  SellGold = 50000
+  Image = rbxassetid://98620373659925
+  Name = 에테르
+  NotQuest = true
+  NotBuy = true
+  Info = 신비한 집합체
+}
+1M 골드 자루 = {
+  SellGold = 1000000
+  Image = rbxassetid://137042861041532
+  Name = 1M 골드 자루
+  NotQuest = true
+  NotBuy = true
+  Info = 1M 골드가 담긴 자루입니다.
+  NotX = true
+}
+100K 골드 자루 = {
+  SellGold = 100000
+  Image = rbxassetid://108666500553972
+  Name = 100K 골드 자루
+  NotQuest = true
+  NotBuy = true
+  Info = 100K 골드가 담긴 자루입니다.
+  NotX = true
+}
+신비한 자루 = {
+  SellGold = 1000
+  Image = rbxassetid://139902211731378
+  Name = 신비한 자루
+  NotQuest = true
+  NotBuy = true
+  Info = 외관은 작은 자루지만, 자루 내부속 공간은 엄청 넓습니다.
+}
+맹독 = {
+  SellGold = 2000
+  Image = rbxassetid://113938200773698
+  Name = 맹독
+  Info = 맹독입니다
+}
+벚꽃 = {
+  SellGold = 3000
+  Image = rbxassetid://94401648876839
+  Name = 벚꽃
+  Info = 파라다이스에서만 재배된다는 큰 마력을 품은 벚꽃입니다.
+}
+오래된 저주 껍데기 = {
+  SellGold = 1000000
+  Image = rbxassetid://130218196472082
+  Name = 오래된 저주 껍데기
+  NotQuest = true
+  NotBuy = true
+  Info = 어떤 무기의 껍데기로 보입니다.. 이곳에 다시 저주를 주입한다면..
+}
+저주 핵 = {
+  SellGold = 250000
+  Image = rbxassetid://88258596700059
+  Name = 저주 핵
+  Info = 저주가 진화하여 핵이 생겼습니다.. 하나의 세포처럼 보입니다.
+}
+털가죽 = {
+  SellGold = 5000
+  Image = rbxassetid://134273703585466
+  Name = 털가죽
+  Info = 늑대의 털가죽 입니다 엄청 따듯해보여요.
+}
+옥 = {
+  SellGold = 120
+  Image = rbxassetid://119924449924878
+  Name = 옥
+  Info = 무사들이 부적으로 가지고 다니는 옥 입니다.
+}
+조화석 = {
+  SellGold = 50000
+  Image = rbxassetid://94360429087486
+  Name = 조화석
+  NotSell = true
+  NotQuest = true
+  Mana = 1500
+  NotBuy = true
+  Info = 마력과 불순물과 신성력이 조화를 이루었습니다.. 정말 신비합니다.
+}
+--------------------------------------------------------------------------------

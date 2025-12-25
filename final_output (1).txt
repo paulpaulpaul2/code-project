@@ -1,0 +1,2438 @@
+Path: ReplicatedStorage.Module.Config.MakeConfig
+--------------------------------------------------------------------------------
+Blade of Frost= {
+  Require = {
+    steel= {
+      Name = steel
+      Number = 100
+    }
+    mysterious eyes= {
+      Name = mysterious eyes
+      Number = 150
+    }
+    rock= {
+      Name = rock
+      Number = 50
+    }
+    jade= {
+      Name = jade
+      Number = 35
+    }
+    desert core= {
+      Name = desert core
+      Number = 1
+    }
+    leather= {
+      Name = leather
+      Number = 2
+    }
+    diamond= {
+      Name = diamond
+      Number = 1
+    }
+  }
+  RequireGold = 12500
+  Name = Blade of Frost
+  RequireTime = 200
+}
+fresh blood= {
+  Require = {
+    steel= {
+      Name = steel
+      Number = 25
+    }
+    Broken Blood Blade= {
+      Name = Broken Blood Blade
+      Number = 1
+    }
+    broken blade= {
+      Name = broken blade
+      Number = 10
+    }
+    jade= {
+      Name = jade
+      Number = 100
+    }
+    cloth= {
+      Name = cloth
+      Number = 25
+    }
+    leather= {
+      Name = leather
+      Number = 3
+    }
+    diamond= {
+      Name = diamond
+      Number = 4
+    }
+  }
+  RequireGold = 25000
+  Name = fresh blood
+  RequireTime = 300
+}
+Desert Legend= {
+  Require = {
+    sand= {
+      Name = Ilsum
+      Number = 500
+    }
+    steel= {
+      Name = steel
+      Number = 105
+    }
+    sandstone= {
+      Name = sandstone
+      Number = 12
+    }
+    cloth= {
+      Name = cloth
+      Number = 25
+    }
+    leather= {
+      Name = leather
+      Number = 8
+    }
+    diamond= {
+      Name = diamond
+      Number = 10
+    }
+  }
+  RequireGold = 7250
+  Name = Desert Legend
+  RequireTime = 180
+}
+sword of oath= {
+  Require = {
+    sand= {
+      Name = Ilsum
+      Number = 250
+    }
+    steel= {
+      Name = steel
+      Number = 25
+    }
+    cloth= {
+      Name = cloth
+      Number = 16
+    }
+    leather= {
+      Name = leather
+      Number = 2
+    }
+    diamond= {
+      Name = diamond
+      Number = 1
+    }
+  }
+  RequireGold = 3000
+  Name = sword of oath
+  RequireTime = 90
+}
+winter treasures= {
+  Require = {
+    primordial rock= {
+      Name = primordial rock
+      Number = 1
+    }
+    electricity of the beginning= {
+      Name = electricity of the beginning
+      Number = 1
+    }
+    ether= {
+      Name = ether
+      Number = 1
+    }
+    the light of the beginning= {
+      Name = sand dagger
+      Number = 1
+    }
+    primordial mineral= {
+      Name = primordial mineral
+      Number = 1
+    }
+  }
+  RequireGold = 50000
+  Name = winter treasures
+  RequireTime = 300
+}
+Goblin's Wrath= {
+  Require = {
+    goblin blood= {
+      Name = goblin blood
+      Number = 999
+    }
+  }
+  RequireGold = 1500
+  Name = Goblin's Wrath
+  RequireTime = 30
+}
+tundra opportunity= {
+  Require = {
+    steel= {
+      Name = steel
+      Number = 80
+    }
+    magma core= {
+      Name = magma core
+      Number = 1
+    }
+    Yeti's Tooth= {
+      Name = Yeti's Tooth
+      Number = 28
+    }
+    jade= {
+      Name = jade
+      Number = 50
+    }
+    mysterious eyes= {
+      Name = mysterious eyes
+      Number = 200
+    }
+    leather= {
+      Name = leather
+      Number = 3
+    }
+    diamond= {
+      Name = diamond
+      Number = 3
+    }
+  }
+  RequireGold = 16000
+  Name = tundra opportunity
+  RequireTime = 200
+}
+cursed eyes= {
+  Require = {
+    steel= {
+      Name = steel
+      Number = 255
+    }
+    primordial mineral= {
+      Name = primordial mineral
+      Number = 1
+    }
+    diamond= {
+      Name = diamond
+      Number = 2
+    }
+    jade= {
+      Name = jade
+      Number = 50
+    }
+    mysterious eyes= {
+      Name = mysterious eyes
+      Number = 166
+    }
+    Yeti's Tooth= {
+      Name = Yeti's Tooth
+      Number = 34
+    }
+    dazzling decision= {
+      Name = hard skin
+      Number = 15
+    }
+  }
+  RequireGold = 30000
+  Name = cursed eyes
+  RequireTime = 300
+}
+steel greatsword= {
+  Require = {
+    slime slime= {
+      Name = slime slime
+      Number = 40
+    }
+    steel= {
+      Name = steel
+      Number = 30
+    }
+    goblin core= {
+      Name = goblin core
+      Number = 1
+    }
+    goblin blood= {
+      Name = goblin blood
+      Number = 25
+    }
+  }
+  RequireGold = 2100
+  Name = steel greatsword
+  RequireTime = 90
+}
+katana= {
+  Require = {
+    steel= {
+      Name = steel
+      Number = 50
+    }
+    cloth= {
+      Name = cloth
+      Number = 15
+    }
+    broken blade= {
+      Name = broken blade
+      Number = 4
+    }
+    jade= {
+      Name = jade
+      Number = 25
+    }
+    desert core= {
+      Name = desert core
+      Number = 1
+    }
+    leather= {
+      Name = leather
+      Number = 10
+    }
+    diamond= {
+      Name = diamond
+      Number = 2
+    }
+  }
+  RequireGold = 10000
+  Name = katana
+  RequireTime = 180
+}
+Golem Destroyer= {
+  Require = {
+    rock= {
+      Name = rock
+      Number = 300
+    }
+    magma core= {
+      Name = magma core
+      Number = 1
+    }
+    steel= {
+      Name = steel
+      Number = 120
+    }
+    gold= {
+      Name = gold
+      Number = 30
+    }
+    diamond= {
+      Name = diamond
+      Number = 5
+    }
+  }
+  RequireGold = 8000
+  Name = Golem Destroyer
+  RequireTime = 180
+}
+iron sword= {
+  Require = {
+    steel= {
+      Name = steel
+      Number = 3
+    }
+    slime slime= {
+      Name = slime slime
+      Number = 30
+    }
+    rock= {
+      Name = rock
+      Number = 5
+    }
+  }
+  RequireGold = 1000
+  Name = iron sword
+  RequireTime = 60
+}
+sand dagger= {
+  Require = {
+    sand= {
+      Name = Ilsum
+      Number = 100
+    }
+    steel= {
+      Name = steel
+      Number = 15
+    }
+    gold= {
+      Name = gold
+      Number = 1
+    }
+    slime slime= {
+      Name = slime slime
+      Number = 10
+    }
+  }
+  RequireGold = 1750
+  Name = sand dagger
+  RequireTime = 60
+}
+Touch of Dawn= {
+  Require = {
+    gold= {
+      Name = gold
+      Number = 51
+    }
+    the light of the beginning= {
+      Name = sand dagger
+      Number = 1
+    }
+    mysterious sack= {
+      Name = hard skin
+      Number = 11
+    }
+    jade= {
+      Name = jade
+      Number = 111
+    }
+    mysterious eyes= {
+      Name = mysterious eyes
+      Number = 111
+    }
+    Yeti's Tooth= {
+      Name = Yeti's Tooth
+      Number = 21
+    }
+    diamond= {
+      Name = diamond
+      Number = 3
+    }
+  }
+  RequireGold = 25000
+  Name = Touch of Dawn
+  RequireTime = 300
+}
+Magma Greatsword= {
+  Require = {
+    magma core= {
+      Name = magma core
+      Number = 1
+    }
+    steel= {
+      Name = steel
+      Number = 150
+    }
+    Golem Core= {
+      Name = Golem Core
+      Number = 1
+    }
+    diamond= {
+      Name = diamond
+      Number = 3
+    }
+  }
+  RequireGold = 8800
+  Name = Magma Greatsword
+  RequireTime = 180
+}
+electric icer= {
+  Require = {
+    steel= {
+      Name = steel
+      Number = 200
+    }
+    electricity of the beginning= {
+      Name = electricity of the beginning
+      Number = 1
+    }
+    mysterious eyes= {
+      Name = mysterious eyes
+      Number = 164
+    }
+    jade= {
+      Name = jade
+      Number = 100
+    }
+    gold= {
+      Name = gold
+      Number = 15
+    }
+    Yeti's Tooth= {
+      Name = Yeti's Tooth
+      Number = 44
+    }
+    diamond= {
+      Name = diamond
+      Number = 5
+    }
+  }
+  RequireGold = 20000
+  Name = electric icer
+  RequireTime = 240
+}
+king's sword= {
+  Require = {
+    gold= {
+      Name = gold
+      Number = 2
+    }
+    steel= {
+      Name = steel
+      Number = 5
+    }
+    slime slime= {
+      Name = slime slime
+      Number = 25
+    }
+    goblin blood= {
+      Name = goblin blood
+      Number = 15
+    }
+  }
+  RequireGold = 1350
+  Name = king's sword
+  RequireTime = 60
+}
+wooden sword= {
+  Require = {
+  }
+  RequireGold = 300
+  Name = wooden sword
+  RequireTime = 30
+}
+stone sword= {
+  Require = {
+    goblin blood= {
+      Name = goblin blood
+      Number = 5
+    }
+    rock= {
+      Name = rock
+      Number = 10
+    }
+  }
+  RequireGold = 500
+  Name = stone sword
+  RequireTime = 60
+}
+mummy slayer= {
+  Require = {
+    sand= {
+      Name = Ilsum
+      Number = 80
+    }
+    steel= {
+      Name = steel
+      Number = 50
+    }
+    sandstone= {
+      Name = sandstone
+      Number = 15
+    }
+    cloth= {
+      Name = cloth
+      Number = 12
+    }
+    leather= {
+      Name = leather
+      Number = 4
+    }
+    diamond= {
+      Name = diamond
+      Number = 2
+    }
+  }
+  RequireGold = 5000
+  Name = mummy slayer
+  RequireTime = 120
+}
+--------------------------------------------------------------------------------
+
+Path: ReplicatedStorage.Module.Config.MakeItemConfig
+--------------------------------------------------------------------------------
+stamina potion(middle) = {
+  Require = {
+    goblin blood= {
+      Name = goblin blood
+      Number = 10
+    }
+    slime slime= {
+      Name = slime slime
+      Number = 30
+    }
+  }
+  RequireGold = 100
+  Name = stamina potion(middle)
+  Lay = 2
+}
+Soup of Oblivion= {
+  Require = {
+    magma core= {
+      Name = magma core
+      Number = 1
+    }
+    Golem Core= {
+      Name = Golem Core
+      Number = 1
+    }
+    sand= {
+      Name = Ilsum
+      Number = 33
+    }
+    fireball= {
+      Name = fireball
+      Number = 54
+    }
+    desert core= {
+      Name = desert core
+      Number = 1
+    }
+    goblin core= {
+      Name = goblin core
+      Number = 1
+    }
+    slime slime= {
+      Name = slime slime
+      Number = 111
+    }
+    leather= {
+      Name = leather
+      Number = 7
+    }
+    goblin blood= {
+      Name = goblin blood
+      Number = 82
+    }
+  }
+  RequireGold = 50000
+  Name = Soup of Oblivion
+  Lay = 999999
+}
+Reinforced downside protection= {
+  Require = {
+    gold= {
+      Name = gold
+      Number = 25
+    }
+    cloth= {
+      Name = cloth
+      Number = 50
+    }
+    diamond= {
+      Name = diamond
+      Number = 10
+    }
+  }
+  RequireGold = 10000
+  Name = Reinforced downside protection
+  Lay = 999
+}
+Broken Blood Blade= {
+  Require = {
+    Broken Blood Sword Fragment= {
+      Name = Broken Blood Sword Fragment
+      Number = 10
+    }
+    steel= {
+      Name = steel
+      Number = 25
+    }
+  }
+  RequireGold = 5000
+  Name = Broken Blood Blade
+  Lay = 99
+}
+stamina potion(big) = {
+  Require = {
+    goblin blood= {
+      Name = goblin blood
+      Number = 25
+    }
+    slime slime= {
+      Name = slime slime
+      Number = 100
+    }
+  }
+  RequireGold = 500
+  Name = stamina potion(big)
+  Lay = 3
+}
+primordial rock= {
+  Require = {
+    warm chill= {
+      Name = warm chill
+      Number = 10
+    }
+    rock= {
+      Name = rock
+      Number = 1000
+    }
+    dazzling decision= {
+      Name = dazzling decision
+      Number = 10
+    }
+    mysterious sack= {
+      Name = hard skin
+      Number = 10
+    }
+  }
+  RequireGold = 10000
+  Name = primordial rock
+  Lay = 8
+}
+goblin core= {
+  Require = {
+    steel= {
+      Name = steel
+      Number = 2
+    }
+    goblin blood= {
+      Name = goblin blood
+      Number = 500
+    }
+  }
+  RequireGold = 500
+  Name = goblin core
+  Lay = 7
+}
+Teleport Record= {
+  Require = {
+    mana stone= {
+      Name = mana stone
+      Number = 1
+    }
+    steel= {
+      Name = steel
+      Number = 500
+    }
+    diamond= {
+      Name = diamond
+      Number = 15
+    }
+  }
+  RequireGold = 50000
+  Name = Teleport Record
+  Lay = 99999999
+}
+Mana Potion(big) = {
+  Require = {
+    sand= {
+      Name = Ilsum
+      Number = 35
+    }
+    slime slime= {
+      Name = slime slime
+      Number = 100
+    }
+    goblin blood= {
+      Name = goblin blood
+      Number = 25
+    }
+  }
+  RequireGold = 750
+  Name = Mana Potion(big)
+  Lay = 6
+}
+stamina potion(cow) = {
+  Require = {
+    goblin blood= {
+      Name = goblin blood
+      Number = 2
+    }
+    slime slime= {
+      Name = slime slime
+      Number = 5
+    }
+  }
+  RequireGold = 15
+  Name = stamina potion(cow)
+  Lay = 1
+}
+mana storage= {
+  Require = {
+    Golem Core= {
+      Name = Golem Core
+      Number = 1
+    }
+    mana stone= {
+      Name = mana stone
+      Number = 3
+    }
+  }
+  RequireGold = 50000
+  Name = mana storage
+  Lay = 999999999
+}
+Mana Potion(middle) = {
+  Require = {
+    sand= {
+      Name = Ilsum
+      Number = 12
+    }
+    slime slime= {
+      Name = slime slime
+      Number = 30
+    }
+    goblin blood= {
+      Name = goblin blood
+      Number = 10
+    }
+  }
+  RequireGold = 180
+  Name = Mana Potion(middle)
+  Lay = 5
+}
+ether= {
+  Require = {
+    mana stone= {
+      Name = mana stone
+      Number = 1
+    }
+    goblin core= {
+      Name = goblin core
+      Number = 1
+    }
+    magma core= {
+      Name = magma core
+      Number = 1
+    }
+    desert core= {
+      Name = desert core
+      Number = 1
+    }
+    Golem Core= {
+      Name = Golem Core
+      Number = 1
+    }
+    steel= {
+      Name = steel
+      Number = 50
+    }
+  }
+  RequireGold = 10000
+  Name = ether
+  Lay = 7
+}
+teleporter= {
+  Require = {
+    gold= {
+      Name = gold
+      Number = 25
+    }
+    goblin core= {
+      Name = goblin core
+      Number = 3
+    }
+    cloth= {
+      Name = cloth
+      Number = 10
+    }
+  }
+  RequireGold = 7500
+  Name = teleporter
+  Lay = 99999999
+}
+parchment with something written on it= {
+  Require = {
+    mana stone= {
+      Name = mana stone
+      Number = 1
+    }
+    unknown paper= {
+      Name = unknown paper
+      Number = 1
+    }
+  }
+  RequireGold = 0
+  Name = Mana when exploded
+  Lay = 1099999999
+}
+Lava Cave Raid Ticket= {
+  Require = {
+    magma core= {
+      Name = magma core
+      Number = 1
+    }
+    leather= {
+      Name = leather
+      Number = 3
+    }
+    diamond= {
+      Name = diamond
+      Number = 1
+    }
+  }
+  RequireGold = 10000
+  Name = Lava Cave Raid Ticket
+  Lay = 10
+}
+Mana Potion(cow) = {
+  Require = {
+    sand= {
+      Name = Ilsum
+      Number = 3
+    }
+    slime slime= {
+      Name = slime slime
+      Number = 10
+    }
+    goblin blood= {
+      Name = goblin blood
+      Number = 2
+    }
+  }
+  RequireGold = 25
+  Name = Mana Potion(cow)
+  Lay = 4
+}
+--------------------------------------------------------------------------------
+
+Path: ReplicatedStorage.Module.Config.MeltItemConfig
+--------------------------------------------------------------------------------
+leather= {
+  Require = {
+    cloth= {
+      Name = cloth
+      Number = 4
+    }
+  }
+  RequireGold = 100
+  Name = leather
+  Lay = 1
+}
+--------------------------------------------------------------------------------
+
+Path: ReplicatedStorage.Module.Config.RaidConfig
+--------------------------------------------------------------------------------
+magic eye= {
+  Name = magic eye
+  Id = 7
+  Info = Mana regeneration speed2Your stomach will stretch.
+  Require = {
+    artificial stone= {
+      Name = artificial stone
+      Number = 12
+    }
+    fireball= {
+      Name = fireball
+      Number = 50
+    }
+    ether= {
+      Name = ether
+      Number = 3
+    }
+  }
+  Lay = 7
+}
+luxury hat= {
+  Name = luxury hat
+  Id = 1
+  Info = Drop amount10% increases.
+  Require = {
+    Crimson Essence= {
+      Name = Crimson Essence
+      Number = 1
+    }
+    leather= {
+      Name = leather
+      Number = 15
+    }
+    cloth= {
+      Name = cloth
+      Number = 25
+    }
+  }
+  Lay = 1
+}
+steel cogwheel= {
+  Name = steel cogwheel
+  Id = 4
+  Info = all stats+ 10
+  Require = {
+    Gray Heartstone= {
+      Name = Gray Heartstone
+      Number = 1
+    }
+    Crimson Essence= {
+      Name = Crimson Essence
+      Number = 1
+    }
+    steel= {
+      Name = steel
+      Number = 500
+    }
+    Twilight Shard= {
+      Name = Twilight Shard
+      Number = 1
+    }
+    diamond= {
+      Name = diamond
+      Number = 25
+    }
+  }
+  Lay = 4
+}
+body armor= {
+  Name = body armor
+  Id = 3
+  Info = Defense Stats+ 25
+  Require = {
+    Gray Heartstone= {
+      Name = Gray Heartstone
+      Number = 1
+    }
+    steel= {
+      Name = steel
+      Number = 100
+    }
+    diamond= {
+      Name = diamond
+      Number = 10
+    }
+  }
+  Lay = 3
+}
+ice hall= {
+  Name = curse
+  Id = 11
+  Info = Stimulates the talent of the mana core and increases the stat multiplier per mana core level.+0.05Add twice as much.
+  Require = {
+    Magic Essence= {
+      Name = Magic Essence
+      Number = 1000
+    }
+    Queen's Ice Core= {
+      Name = Queen's Ice Core
+      Number = 1
+    }
+    magic core= {
+      Name = magic core
+      Number = 1
+    }
+    Frosty Essence= {
+      Name = Frosty Essence
+      Number = 100
+    }
+    Eternal Frost Crystal= {
+      Name = Eternal Frost Crystal
+      Number = 1
+    }
+    bitter cold decision= {
+      Name = bitter cold decision
+      Number = 1
+    }
+  }
+  Lay = 11
+}
+Frostia= {
+  Name = Frostia
+  Id = 10
+  Info = Mana Stats+ 50
+  Require = {
+    Hancheol= {
+      Name = Hancheol
+      Number = 1
+    }
+    mysterious eyes= {
+      Name = mysterious eyes
+      Number = 333
+    }
+    Frosty Essence= {
+      Name = Frosty Essence
+      Number = 50
+    }
+    Eternal Frost Crystal= {
+      Name = Eternal Frost Crystal
+      Number = 1
+    }
+    bitter cold decision= {
+      Name = bitter cold decision
+      Number = 1
+    }
+  }
+  Lay = 10
+}
+Frosty Armor= {
+  Name = Frosty Armor
+  Id = 9
+  Info = Has high cold resistance. It helps you work well in the Frostia region as well..
+  Require = {
+    fur and leather= {
+      Name = fur and leather
+      Number = 250
+    }
+    Frosty Essence= {
+      Name = Frosty Essence
+      Number = 3
+    }
+    artificial stone= {
+      Name = artificial stone
+      Number = 30
+    }
+    ether= {
+      Name = ether
+      Number = 1
+    }
+  }
+  Lay = 9
+}
+fishing rod= {
+  Name = fishing rod
+  Id = 6
+  Info = On kill500 receive gold.
+  Require = {
+    gold= {
+      Name = gold
+      Number = 1500
+    }
+    Gray Heartstone= {
+      Name = Gray Heartstone
+      Number = 2
+    }
+    leather= {
+      Name = leather
+      Number = 200
+    }
+    diamond= {
+      Name = diamond
+      Number = 100
+    }
+  }
+  Lay = 6
+}
+The limit of hardening= {
+  Name = bow tie
+  Id = 2
+  Info = amount of gold sold10% increases.
+  Require = {
+    Twilight Shard= {
+      Name = Twilight Shard
+      Number = 1
+    }
+    cloth= {
+      Name = cloth
+      Number = 100
+    }
+  }
+  Lay = 2
+}
+secondary core= {
+  Name = secondary core
+  Id = 8
+  Info = Increase the efficiency of your mana stats by increasing the output of your mana core.5double increase.
+  Require = {
+    mana stone= {
+      Name = mana stone
+      Number = 1500
+    }
+    Magic Essence= {
+      Name = Magic Essence
+      Number = 250
+    }
+    ether= {
+      Name = ether
+      Number = 15
+    }
+    artificial stone= {
+      Name = artificial stone
+      Number = 50
+    }
+    Crimson Essence= {
+      Name = Crimson Essence
+      Number = 1
+    }
+  }
+  Lay = 8
+}
+life predator= {
+  Name = life predator
+  Id = 5
+  Info = of maximum physical strength3.5% You get additional damage equal to.
+  Require = {
+    mysterious sack= {
+      Name = hard skin
+      Number = 50
+    }
+    magma core= {
+      Name = magma core
+      Number = 25
+    }
+    ether= {
+      Name = ether
+      Number = 1
+    }
+    Golem Core= {
+      Name = Golem Core
+      Number = 10
+    }
+    diamond= {
+      Name = diamond
+      Number = 50
+    }
+  }
+  Lay = 5
+}
+--------------------------------------------------------------------------------
+
+Path: ReplicatedStorage.Module.Config.StyleConfig
+--------------------------------------------------------------------------------
+Raising Goblins= {
+  Color = 0, 0.666667, 0
+  ToolTip = A title earned when you obtain the Goblin Fury skill.
+  Name = Raising Goblins
+}
+handsome voice actor= {
+  Color = 1, 0.666667, 0
+  ToolTip = Title given to voice actors
+  Name = handsome voice actor
+}
+game artist= {
+  Color = 1, 0.666667, 1
+  ToolTip = Game Artist Title
+  Name = game artist
+}
+The pinnacle of swordsmanship= {
+  Color = 0.666667, 0.666667, 1
+  ToolTip = Continuous slash, blood slash, Title obtained when awakening the skill Ilseom
+  Name = The pinnacle of swordsmanship
+}
+higher world= {
+  Color = 1, 0.666667, 1
+  ToolTip = 2A title given to players who have arrived in the dimension.
+  Name = It gets bigger as
+}
+developer= {
+  Color = 1, 0, 0
+  ToolTip = A title you can get as a game developer
+  Name = developer
+}
+VIP = {
+  Color = 1, 1, 0
+  ToolTip = VIP Title awarded to players who purchase the Game Pass
+  Name = VIP
+}
+manager= {
+  Color = 0.333333, 1, 0.498039
+  ToolTip = Title given to administrators
+  Name = manager
+}
+VVIP = {
+  Color = 0, 0, 0
+  ToolTip = Cumulative Robux usage5Title given to players with more than 1,000 players
+  Name = VVIP
+}
+1secrets of dimension= {
+  Color = 0.333333, 1, 1
+  ToolTip = 1A title given to players who have solved the secrets of the dimension.
+  Name = 1secrets of dimension
+}
+alpha player= {
+  Color = 1, 0.376471, 0.376471
+  ToolTip = A title received by playing the game when it was not long after its release.
+  Name = alpha player
+}
+--------------------------------------------------------------------------------
+
+Path: ReplicatedStorage.Module.Config.ArmorConfig
+--------------------------------------------------------------------------------
+tooth necklace= {
+  Image = rbxassetid://72291550982169
+  Name = tooth necklace
+  Id = 17
+  Price = 8000
+  Hp = 100
+  Armor = 15
+}
+dark helmet= {
+  Name = dark helmet
+  Id = 21
+  Price = 45000
+  Hp = 500
+  Armor = 0
+}
+queen's ring= {
+  Name = queen's ring
+  Id = 26
+  Price = 260000
+  Hp = 700
+  Armor = 70
+}
+pyramid beads= {
+  Image = rbxassetid://135965239971399
+  Name = pyramid beads
+  Id = 10
+  Price = 2100
+  Hp = 0
+  Armor = 8
+}
+goblin armor= {
+  Name = goblin armor
+  Id = 1
+  Price = 1000
+  Hp = 15
+  Armor = 1.5
+}
+warrior headband= {
+  Image = rbxassetid://100811706094924
+  Name = warrior headband
+  Id = 13
+  Price = 5670
+  Hp = 150
+  Armor = 1
+}
+sand belt= {
+  Name = sand belt
+  Id = 10
+  Price = 2750
+  Hp = 100
+  Armor = 0
+}
+dark armor= {
+  Name = dark armor
+  Id = 22
+  Price = 50000
+  Hp = 150
+  Armor = 50
+}
+diamond ring= {
+  Image = rbxassetid://125794839250331
+  Name = diamond ring
+  Id = 4
+  Price = 2000
+  Hp = 40
+  Armor = 3
+}
+primordial snow= {
+  Name = primordial snow
+  Id = 20
+  Price = 30000
+  Hp = 300
+  Armor = 15
+}
+goblin anklet= {
+  Name = goblin anklet
+  Id = 11
+  Price = 500
+  Hp = 5
+  Armor = 0
+}
+snowflake brooch= {
+  Name = snowflake brooch
+  Id = 16
+  Price = 7200
+  Hp = 70
+  Armor = 15
+}
+paradise soul body= {
+  Name = paradise soul body
+  Id = 24
+  Price = 100000
+  Hp = 1000
+  Armor = 0
+}
+samurai hat= {
+  Image = rbxassetid://72018972354757
+  Name = samurai hat
+  Id = 23
+  Price = 75000
+  Hp = 700
+  Armor = 0
+}
+magma pendant= {
+  Name = magma pendant
+  Id = 5
+  Price = 3000
+  Hp = 60
+  Armor = 5
+}
+necklace of light= {
+  Name = necklace of light
+  Id = 19
+  Price = 25000
+  Hp = 400
+  Armor = 0
+}
+warrior flag= {
+  Name = warrior flag
+  Id = 14
+  Price = 6300
+  Hp = 100
+  Armor = 10
+}
+magma brooch= {
+  Name = magma brooch
+  Id = 7
+  Price = 2500
+  Hp = 50
+  Armor = 4.4
+}
+Oni Mask= {
+  Image = rbxassetid://86363981798886
+  Name = Oni Mask
+  Id = 15
+  Price = 15000
+  Hp = 300
+  Armor = 0
+}
+tooth necklace= {
+  Image = rbxassetid://119993590675802
+  Name = mummy shawl
+  Id = 9
+  Price = 2100
+  Hp = 80
+  Armor = 0
+}
+arcana brooch= {
+  Name = arcana brooch
+  Id = 25
+  Price = 200000
+  Hp = 600
+  Armor = 60
+}
+Magma Orb= {
+  Image = rbxassetid://78335216183517
+  Name = Magma Orb
+  Id = 12
+  Price = 5000
+  Hp = 50
+  Armor = 10
+}
+slime earrings= {
+  Image = rbxassetid://101951455796961
+  Name = slime earrings
+  Id = 6
+  Price = 800
+  Hp = 15
+  Armor = 0
+}
+titan cloak= {
+  Image = rbxassetid://71653240879956
+  Name = titan cloak
+  Id = 18
+  Price = 25000
+  Hp = 250
+  Armor = 10
+}
+sand earrings= {
+  Name = sand earrings
+  Id = 8
+  Price = 1000
+  Hp = 38
+  Armor = 0
+}
+stone ring= {
+  Image = rbxassetid://139439907632708
+  Name = stone ring
+  Id = 2
+  Price = 750
+  Hp = 5
+  Armor = 1
+}
+gold ring= {
+  Image = rbxassetid://85190793059448
+  Name = gold ring
+  Id = 3
+  Price = 1250
+  Hp = 25
+  Armor = 1.5
+}
+--------------------------------------------------------------------------------
+
+Path: ReplicatedStorage.Module.Config.WeaponConfig
+--------------------------------------------------------------------------------
+Blade of Frost= {
+  Name = Blade of Frost
+  Cool = 0.5
+  Id = 16
+  UpgradePrice = 1900
+  Range = 5.5
+  Damage = 69
+}
+The fate of sudden death= {
+  Name = The fate of sudden death
+  Cool = 0.7
+  Id = 28
+  UpgradePrice = 11500
+  Range = 9
+  Damage = 220
+}
+fresh blood= {
+  Name = fresh blood
+  Cool = 0.6
+  Id = 14
+  UpgradePrice = 2500
+  Range = 6
+  Damage = 85
+}
+Desert Legend= {
+  Name = Desert Legend
+  Cool = 0.8
+  Id = 10
+  UpgradePrice = 1000
+  Range = 6
+  Damage = 46
+}
+sword of oath= {
+  Name = sword of oath
+  Cool = 0.7
+  Id = 8
+  UpgradePrice = 650
+  Range = 5.5
+  Damage = 34
+}
+prostron= {
+  Name = prostron
+  Cool = 0.8
+  Id = 29
+  UpgradePrice = 14000
+  Range = 10
+  Damage = 260
+}
+Yonghwado= {
+  Name = Yonghwado
+  Cool = 0.6
+  Id = 27
+  UpgradePrice = 12500
+  Range = 9
+  Damage = 230
+}
+Cherry blossoms too= {
+  Name = Cherry blossoms too
+  Cool = 0.7
+  Id = 26
+  UpgradePrice = 12500
+  Range = 8
+  Damage = 190
+}
+mummy slayer= {
+  Name = mummy slayer
+  Cool = 0.5
+  Id = 9
+  UpgradePrice = 800
+  Range = 4.5
+  Damage = 29
+}
+winter treasures= {
+  Name = winter treasures
+  Cool = 0.8
+  Id = 21
+  UpgradePrice = 5000
+  Range = 8
+  Damage = 135
+}
+[DEV] Midnight Heaven's Scythe= {
+  Name = [DEV] Midnight Heaven's Scythe
+  Cool = 0.01
+  Id = 15
+  UpgradePrice = 100000000
+  Range = 20
+  Damage = 1
+}
+Cursed Blood Sword= {
+  Name = Cursed Blood Sword
+  Cool = 0.65
+  Id = 24
+  UpgradePrice = 10000
+  Range = 7
+  Damage = 165
+}
+dark fire= {
+  Name = dark fire
+  Cool = 0.7
+  Id = 23
+  UpgradePrice = 7500
+  Range = 8
+  Damage = 140
+}
+[DEV] Mountain Butterfly Chain Arm= {
+  Name = [DEV] Mountain Butterfly Chain Arm
+  Cool = 1.2
+  Id = 22
+  UpgradePrice = 100000000
+  Range = 15
+  Damage = 7500
+}
+Goblin's Wrath= {
+  Name = Goblin's Wrath
+  Cool = 0.9
+  Id = 6
+  UpgradePrice = 200
+  Range = 7.5
+  Damage = 20
+}
+tundra opportunity= {
+  Name = tundra opportunity
+  Cool = 0.7
+  Id = 17
+  UpgradePrice = 2150
+  Range = 6
+  Damage = 74
+}
+cursed eyes= {
+  Name = cursed eyes
+  Cool = 0.6
+  Id = 20
+  UpgradePrice = 3000
+  Range = 6.5
+  Damage = 100
+}
+steel greatsword= {
+  Name = steel greatsword
+  Cool = 1
+  Id = 5
+  UpgradePrice = 500
+  Range = 7
+  Damage = 28
+}
+katana= {
+  Name = katana
+  Cool = 0.6
+  Id = 13
+  UpgradePrice = 1650
+  Range = 5.5
+  Damage = 62
+}
+Golem Destroyer= {
+  Name = Golem Destroyer
+  Cool = 0.4
+  Id = 11
+  UpgradePrice = 1200
+  Range = 5.3
+  Damage = 39
+}
+iron sword= {
+  Name = iron sword
+  Cool = 0.8
+  Id = 3
+  UpgradePrice = 220
+  Range = 5
+  Damage = 16
+}
+sand dagger= {
+  Name = sand dagger
+  Cool = 0.3
+  Id = 7
+  UpgradePrice = 450
+  Range = 3.5
+  Damage = 12.5
+}
+Touch of Dawn= {
+  Name = Touch of Dawn
+  Cool = 0.7
+  Id = 19
+  UpgradePrice = 2800
+  Range = 6.5
+  Damage = 95
+}
+Magma Greatsword= {
+  Name = Magma Greatsword
+  Cool = 0.7
+  Id = 12
+  UpgradePrice = 1500
+  Range = 6
+  Damage = 57
+}
+electric icer= {
+  Name = electric icer
+  Cool = 0.9
+  Id = 18
+  UpgradePrice = 2500
+  Range = 6.3
+  Damage = 90
+}
+king's sword= {
+  Name = king's sword
+  Cool = 0.7
+  Id = 4
+  UpgradePrice = 350
+  Range = 5.2
+  Damage = 20
+}
+wooden sword= {
+  Name = wooden sword
+  Cool = 0.7
+  Id = 1
+  UpgradePrice = 100
+  Range = 4
+  Damage = 10
+}
+stone sword= {
+  Name = stone sword
+  Cool = 0.7
+  Id = 2
+  UpgradePrice = 150
+  Range = 4.5
+  Damage = 12
+}
+Cheonjeolchu= {
+  Name = Cheonjeolchu
+  Cool = 1.2
+  Id = 25
+  UpgradePrice = 10000
+  Range = 11
+  Damage = 180
+}
+--------------------------------------------------------------------------------
+
+Path: ReplicatedStorage.Module.Config.SkillConfig
+--------------------------------------------------------------------------------
+Goblin's Fury= {
+  Passive = false
+  Name = Goblin's Fury
+  Lay = 9999
+  Id = 12
+  Mana = 100
+  Info = I don't know why, but I can now summon goblins.. (light50 damage10) Per Goblin Killed0.1%The goblin you summon becomes stronger.0.01%hard skin
+  Cool = 60
+}
+rubber skin= {
+  Lay = 8
+  EvolutionInfo = Skin has evolved further in cold spaces... statue,Immune to fire
+  Id = 9
+  EvolutionName = absolute skin
+  Passive = true
+  Name = rubber skin
+  ManaStone = 7
+  Evolution = true
+  Info = Become immune to burns!!
+  Mana = 0
+  Cool = 0
+}
+unknown= {
+  Lay = 10
+  EvolutionInfo = Invisible things began to appear..
+  Id = 11
+  EvolutionName = mysterious eyes
+  Passive = true
+  Name = unknown
+  ManaStone = 10
+  Evolution = true
+  Info = ???
+  Mana = 0
+  Cool = 0
+}
+Ilsum= {
+  EvolutionName2 = cherry blossom island
+  Lay = 6
+  EvolutionInfo = A glimpse5By shouting a thousand times, Ilseom evolved.. Rushes and slashes at the speed of light. of damage700% (100%probability of bleeding)
+  Id = 6
+  EvolutionName = extinction
+  Evolution = true
+  Passive = false
+  Name = Ilsum
+  ManaStone = 5
+  Info = It rushes and cuts at very high speeds.. of damage350% (30%probability of bleeding)
+  EvolutionInfo2 = I found the source of the true skill. In addition, the advantages of the skills originally learned have been combined.(low mana cost). of damage1000% (100%probability of bleeding) The skill leaves a mark on the enemy hit and then explodes..(of damage500%)
+  Mana = 50
+  Cool = 12
+}
+focus on one point= {
+  Lay = 11
+  EvolutionInfo = I realized how to use mana. After condensing the attack to one point and stabbing3After a second, mana explodes within the body of the damaged enemy..(Mana when exploded10% X 25) damage
+  Id = 14
+  EvolutionName = one point explosion
+  Passive = false
+  Name = focus on one point
+  ManaStone = 10
+  Evolution = true
+  Info = Compresses the attack to one point and stabs it.. of damage500%
+  Mana = 200
+  Cool = 5
+}
+light= {
+  Lay = 9
+  EvolutionInfo = I learned an efficient way to use mana in large quantities..(Increased range). (of remaining mana50%use.) damage: (Mana usedX 10)
+  Id = 10
+  EvolutionName = spa
+  Passive = false
+  Name = light
+  ManaStone = 7
+  Evolution = true
+  Info = Collides mana to emit tremendous light.(of remaining mana50%use.) damage: (Mana usedX 5)
+  Mana = 0
+  Cool = 5
+}
+hall= {
+  EvolutionName2 = Extreme bloodshed
+  Lay = 16
+  EvolutionInfo = It is a crystal made by permeating mana found in very deep places.. of damage750%
+  Id = 19
+  EvolutionName = Bloodline
+  Evolution = true
+  Passive = false
+  Name = sword
+  ManaStone = 100
+  Info = It forms a sword and flies away.. I don't think I can use it well yet..  of damage100%
+  EvolutionInfo2 = Due to the large amount of mana, the ice explodes when it touches the enemy, causing damage.. of damage1350%
+  Mana = 1000
+  Cool = 7
+}
+cold salt= {
+  Passive = true
+  Name = cold salt
+  Lay = 99
+  Id = 7
+  Mana = 0
+  Info = Low-temperature flames born under special circumstances are not easily extinguished.(Slow movement speed)(15Tick ​​persists). attack power: 1per tick(5 + Mana StatX 1)Dmg
+  Cool = 0
+}
+flame= {
+  Lay = 2
+  EvolutionInfo = The flame extinguished by absorbing special heat.. Chlorine property is added to the attack.(5Tick ​​persists). attack power: 1per tick(5 + Mana StatX 3)Dmg
+  Id = 2
+  EvolutionName = chloride
+  Passive = true
+  Name = flame
+  ManaStone = 2
+  Evolution = true
+  Info = Fire attribute is added to attack(5Tick ​​persists). attack power: 1per tick(5 + Mana StatX 1)Dmg
+  Mana = 0
+  Cool = 0
+}
+Rotational beheading= {
+  Lay = 12
+  EvolutionInfo = It spins and pulls nearby enemies, then spins and attacks.. of damage1000%(moxibustion in the air1candle)
+  Id = 15
+  EvolutionName = Huppungwolcham
+  Passive = false
+  Name = Rotational beheading
+  ManaStone = 25
+  Evolution = true
+  Info = Rotates and attacks in all directions. of damage700%(moxibustion in the air1candle) 
+  Mana = 250
+  Cool = 7
+}
+Hardening= {
+  Lay = 3
+  EvolutionInfo = The limit of hardening. Defense stats50 rises(Doesn't cause bleeding!)
+  Id = 3
+  EvolutionName = ultra hard
+  Passive = true
+  Name = Hardening
+  ManaStone = 1
+  Evolution = true
+  Info = Defense stats25 rises
+  Mana = 0
+  Cool = 0
+}
+Take down= {
+  Lay = 1
+  EvolutionInfo = It is an attack realized at the edge of death.. It is a frost crystal that exists forever and never melts.. attack power: maximum stamina35% + damage+ 25% (floating in the air1candle)
+  Id = 1
+  EvolutionName = ground crasher
+  Passive = false
+  Name = Take down
+  ManaStone = 1
+  Evolution = true
+  Info = Attacks by hitting the ground. attack power: maximum stamina25% + damage+ 10% (floating in the air1candle)
+  Mana = 25
+  Cool = 8
+}
+ice pick= {
+  EvolutionName2 = Bingchu
+  Lay = 15
+  EvolutionInfo = Due to the large amount of mana, the ice explodes when it touches the enemy, causing damage.. (mana5% consumption) damage: (Mana usedX 15), explosion damage: (Mana usedX 5)
+  Id = 18
+  EvolutionName = ice boom
+  Evolution = true
+  Passive = false
+  Name = ice pick
+  ManaStone = 50
+  Info = Creates ice with mana and shoots it. (mana5% consumption) damage: (Mana usedX 15)
+  EvolutionInfo2 = Due to the large amount of mana, the ice explodes when it touches the enemy, causing damage.. mana5% consumption) damage: (Mana usedX 15), explosion damage: (Mana usedX 5)
+  Mana = 0
+  Cool = 3
+}
+Detect Mana= {
+  Lay = 90000
+  EvolutionInfo = Circulate mana inside the body and send it to the mana core.. (every second5% Mana Consumption) of consumed mana0.5Percent goes into the core.
+  Id = 13
+  EvolutionName = Mana Cycle
+  Passive = false
+  Name = Detect Mana
+  ManaStone = 10
+  Evolution = true
+  Info = I feel the mana in the air.. I'm not sure yet..(every second5% Mana Consumption)
+  Mana = 0
+  Cool = 1
+}
+The essence of mining= {
+  Lay = -1
+  Passive = true
+  Name = The essence of mining
+  ManaStone = 1
+  Id = 17
+  Mana = 0
+  Info = Damage to ore+100%
+  Cool = 0
+}
+chill= {
+  Lay = 7
+  Passive = true
+  Name = chill
+  ManaStone = 3
+  Id = 8
+  Mana = 0
+  Info = When attacking(1+ Mana StatX 0.5)% Chance of inflicting frostbite(10Take down). (Frostbite does not come off at once5Freezes when hit1candle)
+  Cool = 0
+}
+blood slash= {
+  EvolutionName2 = Cherry blossoms
+  Lay = 5
+  EvolutionInfo = This is the pinnacle of swordsmanship reached by cutting again and again.. This is a technology that will destroy everything.. 1hall: damage55% (5%probability of bleeding)
+  Id = 5
+  EvolutionName = Bloody destruction
+  Evolution = true
+  Passive = false
+  Name = blood slash
+  ManaStone = 5
+  Info = Quickly cover a wide range of fronts7Cut it down. 1hall: damage45% (3%probability of bleeding)
+  EvolutionInfo2 = I found the source of the true skill. In addition, the advantages of the skills originally learned have been combined.(low mana cost). 1hall: damage70% (10%probability of bleeding) At the end, it explodes and knocks you back..
+  Mana = 35
+  Cool = 9
+}
+Continuous slash= {
+  Lay = 4
+  EvolutionInfo = It is a cherry blossom with great magic that is said to be grown only in Paradise.. But not as good as that samurai.. 1hall: damage40% (2%probability of bleeding)
+  Id = 4
+  EvolutionName = rampage
+  Passive = false
+  Name = Continuous slash
+  ManaStone = 3
+  Evolution = true
+  Info = Fast forward7Cut it down. 1hall: damage35% (1%probability of bleeding)
+  Mana = 30
+  Cool = 6
+}
+Nakhwacham= {
+  Lay = 14
+  Passive = false
+  Name = Nakhwacham
+  ManaStone = 50
+  Id = 16
+  Mana = 500
+  Info = It sends out small slashes quickly.. Damage per tick40%
+  Cool = 12
+}
+--------------------------------------------------------------------------------
+
+Path: ReplicatedStorage.Module.Config.ItemConfig
+--------------------------------------------------------------------------------
+Hancheol= {
+  SellGold = 5000000
+  Image = rbxassetid://84596379254322
+  Name = Hancheol
+  NotQuest = true
+  NotBuy = true
+  Info = The extreme cold seeps into the iron, giving it incredible strength.. I think it will be a good weapon material..
+}
+gold= {
+  SellGold = 200
+  Image = rbxassetid://136416680151717
+  Name = gold
+  Info = It's gold. Often used for valuable items.
+}
+dragon stone= {
+  SellGold = 3000000
+  Image = rbxassetid://85439287075300
+  Name = developer
+  NotQuest = true
+  Mana = 100000
+  NotBuy = true
+  Info = It is an ore filled with the energy of a dragon.. Very rare!!
+}
+alpha player badge= {
+  NotBuy = true
+  Name = alpha player badge
+  Info = A token given out shortly after the game was released.(If you have this, you are an early user)
+}
+stamina potion(big) = {
+  Info = Stamina when used15% recovery
+  Image = rbxassetid://137635253214218
+  Name = stamina potion(big)
+  Active = true
+}
+Recognition from the head of Paradise= {
+  Image = rbxassetid://136938425229046
+  NotBuy = true
+  Name = Recognition from the head of Paradise
+  Info = This is recognition from the head of Paradise.. you are strong!
+}
+fireball= {
+  SellGold = 75
+  Image = rbxassetid://115556999161092
+  Name = fireball
+  Info = This is a fire sphere dropped by Magma Blaster..
+}
+Teleport Record= {
+  Name = Teleport Record
+  Active = true
+  Info = Note the location to teleport to.[teleporter]You can teleport if you have.
+  NotUse = true
+  NotRaid = true
+}
+Mana Potion(big) = {
+  Info = Magma Orb15% recovery
+  Image = rbxassetid://118860918739162
+  Name = Mana Potion(big)
+  Active = true
+}
+10M gold sack= {
+  SellGold = 10000000
+  Image = rbxassetid://100274877952244
+  Name = 10M gold sack
+  NotQuest = true
+  NotBuy = true
+  Info = 10M It's a sack full of gold..
+  NotX = true
+}
+Queen's Ice Core= {
+  SellGold = 3000000
+  Image = rbxassetid://85414817249953
+  Name = Queen's Ice Core
+  NotQuest = true
+  NotBuy = true
+  Info = It is a collection of magical powers that only existed within the queen's body.. It seems to be related to the queen's ice attribute..
+}
+Eternal Frost Crystal= {
+  SellGold = 3000000
+  Image = rbxassetid://80787697467732
+  Name = Eternal Frost Crystal
+  NotQuest = true
+  NotBuy = true
+  Info = It helps you work well in the Frostia region as well..
+}
+Twilight Shard= {
+  SellGold = 30000
+  Image = rbxassetid://108897819891704
+  Name = Twilight Shard
+  NotQuest = true
+  NotBuy = true
+  Info = Contains mysterious power. I don't know yet.
+}
+sand= {
+  SellGold = 5
+  Image = rbxassetid://137713954567510
+  Name = Ilsum
+  Info = It's a very common sand..
+}
+cloth= {
+  SellGold = 50
+  Image = rbxassetid://119275803014301
+  Name = cloth
+  Info = It is a mysterious fabric that does not tear easily..
+}
+robux= {
+  NotBuy = true
+  Name = robux
+  Info = Each at the Game Pass store1This is a Robux item that can be purchased with Robux..
+}
+diamond= {
+  SellGold = 2500
+  Image = rbxassetid://135582820651670
+  Name = diamond
+  Info = It's a diamond. This is an essential item for a good weapon..
+}
+Magic Essence= {
+  SellGold = 50000
+  Image = rbxassetid://101870569554005
+  Name = Magic Essence
+  NotSell = true
+  NotQuest = true
+  Mana = 1250
+  NotBuy = true
+  Info = Only the essence of magic melted and formed a crystal..
+}
+Soup of Oblivion= {
+  Info = Reset stats when used
+  Image = rbxassetid://123347514409527
+  Name = Soup of Oblivion
+  Active = true
+}
+electricity of the beginning= {
+  SellGold = 50000
+  Image = rbxassetid://75452760075528
+  Name = electricity of the beginning
+  Info = Electricity has existed since the beginning of time..
+}
+Golem Core= {
+  SellGold = 25000
+  Image = rbxassetid://85087565538038
+  Name = Golem Core
+  Info = This is the core embedded in the center of the golem.. Has a low chance of being dropped by golem type mobs.
+}
+primordial rock= {
+  SellGold = 50000
+  Image = rbxassetid://113218570025402
+  Name = primordial rock
+  NotQuest = true
+  NotBuy = true
+  Info = It is a rock that has existed since the beginning.
+}
+goblin core= {
+  SellGold = 3000
+  Image = rbxassetid://95404353852312
+  Name = goblin core
+  Info = It is a crystal made by permeating mana found in very deep places.
+}
+unknown paper= {
+  SellGold = 1
+  Image = rbxassetid://96331899026344
+  Name = unknown paper
+  NotQuest = true
+  NotBuy = true
+  Info = There is something written. I didn't understand.
+}
+warm chill= {
+  SellGold = 4000
+  Image = rbxassetid://128666401901711
+  Name = warm chill
+  Info = It's warm.. It's cold.. Can we make something like this again??
+}
+Yeti's Tooth= {
+  SellGold = 140
+  Image = rbxassetid://114741313773389
+  Name = Yeti's Tooth
+  Info = These are the teeth of a Yeti living in the snowy fields..
+}
+dazzling decision= {
+  SellGold = 3000
+  Image = rbxassetid://117736807760942
+  Name = dazzling decision
+  Info = It's dazzling and I can't see clearly.. Has divine power.
+}
+mana storage= {
+  Info = It is a rock that has existed since the beginning., Save all your mana to storage. Magic, impurity, and divine power are in harmony..(maximum upper limit50K)
+  NotUse = true
+  Name = mana storage
+  Active = true
+}
+Frosty Essence= {
+  SellGold = 50000
+  Image = rbxassetid://101038694253783
+  Name = Frosty Essence
+  NotSell = true
+  NotQuest = true
+  Mana = 15500
+  NotBuy = true
+  Info = Contains magical power and the secrets of winter.. Could be a good weapon, I think it could be a good mana resource..
+}
+teleporter= {
+  Image = rbxassetid://89185468314421
+  Name = teleporter
+  Active = true
+  Info = mana50This is jade that warriors carry as an amulet.. item[Teleport Record]If you do not record it, you cannot use teleportation..(Cool time60candle)
+  NotUse = true
+  NotRaid = true
+}
+Winter Queen Raid Ticket= {
+  SellGold = 10000
+  Image = rbxassetid://127410830248310
+  Name = Winter Queen Raid Ticket
+  NotSell = true
+  NotQuest = true
+  NotBuy = true
+  Info = This is the ticket needed for the Winter Queen Raid..
+}
+fangs= {
+  SellGold = 200
+  Image = rbxassetid://106161978351144
+  Name = fangs
+  Info = These are poisonous teeth..
+}
+simple space teleporter= {
+  Name = simple space teleporter
+  Active = true
+  Info = Cheonjeolchu1If it's a dimension2dimensionally, 2If it's a dimension1You can instantly move to the dimension.
+  NotUse = true
+  NotRaid = true
+}
+mysterious eyes= {
+  SellGold = 100
+  Image = rbxassetid://87672796462062
+  Name = mysterious eyes
+  Info = Mysterious snow that never melts
+}
+Mana Potion(cow) = {
+  Info = Magma Orb3% recovery
+  Image = rbxassetid://135788031843688
+  Name = Mana Potion(cow)
+  Active = true
+}
+primordial mineral= {
+  SellGold = 100000
+  Image = rbxassetid://106275909226332
+  Name = primordial mineral
+  Info = It is the mineral of the beginning..
+}
+magic core= {
+  SellGold = 50000
+  Image = rbxassetid://99387010066860
+  Name = magic core
+  NotSell = true
+  NotQuest = true
+  Mana = 1500000
+  NotBuy = true
+  Info = Mana Core75Low-temperature flames born under special circumstances are not easily extinguished..
+}
+bitter cold decision= {
+  SellGold = 3000000
+  Image = rbxassetid://128043709612794
+  Name = bitter cold decision
+  NotQuest = true
+  NotBuy = true
+  Info = This is a decision made by the harsh temperatures and environment..
+}
+[+]mana storage= {
+  Info = It is a rock that has existed since the beginning., Save all your mana to storage. Magic, impurity, and divine power are in harmony..(maximum upper limit50M)
+  NotUse = true
+  Name = [+]mana storage
+  Active = true
+}
+goblin blood= {
+  SellGold = 10
+  Image = rbxassetid://73445839802609
+  Name = goblin blood
+  Info = It's goblin blood..
+}
+Soup of Golden Oblivion= {
+  Image = rbxassetid://121113046731989
+  Name = Soup of Golden Oblivion
+  Active = true
+  NotUse = true
+  Info = When used, stats are reset and not consumed.!
+}
+magma core= {
+  SellGold = 10000
+  Image = rbxassetid://140290802243643
+  Name = magma core
+  Info = This is a core type item that is dropped by lava golems..
+}
+rock= {
+  SellGold = 16
+  Image = rbxassetid://82969884197563
+  Name = rock
+  Info = It's just a stone.
+}
+parchment with something written on it= {
+  SellGold = 100
+  Image = rbxassetid://82675621413281
+  Name = Mana when exploded
+  NotQuest = true
+  NotBuy = true
+  Info = I think it will be used somewhere..
+}
+desert core= {
+  SellGold = 7500
+  Image = rbxassetid://106931893149380
+  Name = desert core
+  Info = This is a core type item that drops from desert monsters..
+}
+wolf teeth= {
+  SellGold = 6500
+  Image = rbxassetid://110256466940148
+  Name = wolf teeth
+  Info = It's a wolf's tooth. It seems harder than steel.
+}
+10K gold sack= {
+  SellGold = 10000
+  Image = rbxassetid://107532468061691
+  Name = 10K gold sack
+  NotQuest = true
+  NotBuy = true
+  Info = 10K It's a sack full of gold..
+  NotX = true
+}
+Lava Cave Raid Ticket= {
+  SellGold = 10000
+  Image = rbxassetid://87082061703991
+  Name = Lava Cave Raid Ticket
+  NotSell = true
+  NotQuest = true
+  NotBuy = true
+  Info = This is the ticket needed for the lava cave raid..
+}
+broken blade= {
+  SellGold = 1000
+  Image = rbxassetid://119687382643771
+  Name = broken blade
+  Info = It's the blade of the warrior's broken sword..
+}
+Mana Potion(middle) = {
+  Info = Magma Orb8% recovery
+  Image = rbxassetid://103933419440265
+  Name = Mana Potion(middle)
+  Active = true
+}
+body armor= {
+  SellGold = 2000
+  Image = rbxassetid://113786672334351
+  Name = curse
+  Info = The curse came together and became matter.. The opposite of the curse is divine power.
+}
+the light of the beginning= {
+  SellGold = 75000
+  Image = rbxassetid://120028916364991
+  Name = sand dagger
+  Info = It is the light born in the beginning.
+}
+Broken Blood Blade= {
+  SellGold = 35000
+  Image = rbxassetid://96207591749800
+  Name = Broken Blood Blade
+  NotBuy = true
+  Info = A samurai's broken sword
+}
+stamina potion(middle) = {
+  Info = Stamina when used8% recovery
+  Image = rbxassetid://121266740600462
+  Name = stamina potion(middle)
+  Active = true
+}
+mana stone= {
+  SellGold = 50000
+  Image = rbxassetid://109598582259334
+  Name = mana stone
+  NotSell = true
+  NotQuest = true
+  Mana = 100
+  Info = This is a very rare item that drops when a being above your level dies..
+}
+stamina potion(cow) = {
+  Info = Stamina when used3% recovery
+  Image = rbxassetid://120135373758111
+  Name = stamina potion(cow)
+  Active = true
+}
+Soup of Forgetting= {
+  Info = I only forget the equipped skills.. be careful!
+  Name = Soup of Forgetting
+  Active = true
+}
+sandstone= {
+  SellGold = 66
+  Image = rbxassetid://85104092289351
+  Name = sandstone
+  Info = This is a sandstone found near the pyramids..
+}
+slime slime= {
+  SellGold = 7
+  Image = rbxassetid://94186208614251
+  Name = slime slime
+  Info = It's slime's slime..
+}
+leather= {
+  SellGold = 500
+  Image = rbxassetid://95157611064699
+  Name = leather
+  Info = This is really tough leather..
+}
+Reinforced downside protection= {
+  Image = rbxassetid://102304436185534
+  Name = Reinforced downside protection
+  Info = Title awarded to players who purchase the Game Pass. (1Delete when used)
+}
+Broken Blood Sword Fragment= {
+  SellGold = 2500
+  Image = rbxassetid://102308710606209
+  Name = Broken Blood Sword Fragment
+  NotBuy = true
+  Info = It is a fragment of a broken blood sword..
+}
+steel= {
+  SellGold = 35
+  Image = rbxassetid://82684342892525
+  Name = steel
+  Info = It's iron. It is often used as an important resource during production..
+}
+Crimson Essence= {
+  SellGold = 30000
+  Image = rbxassetid://117721911144933
+  Name = Crimson Essence
+  NotQuest = true
+  NotBuy = true
+  Info = Contains ancient vitality.
+}
+mysterious sack= {
+  SellGold = 2000
+  Image = rbxassetid://82828511014399
+  Name = hard skin
+  Info = It's a very hard skin.. It doesn't even burn in fire!
+}
+Gray Heartstone= {
+  SellGold = 30000
+  Image = rbxassetid://137134384722982
+  Name = Gray Heartstone
+  NotQuest = true
+  NotBuy = true
+  Info = This is the core of the lava incarnation golem.
+}
+ether= {
+  SellGold = 50000
+  Image = rbxassetid://98620373659925
+  Name = ether
+  NotQuest = true
+  NotBuy = true
+  Info = a mysterious conglomerate
+}
+1M gold sack= {
+  SellGold = 1000000
+  Image = rbxassetid://137042861041532
+  Name = 1M gold sack
+  NotQuest = true
+  NotBuy = true
+  Info = 1M It's a sack full of gold..
+  NotX = true
+}
+100K gold sack= {
+  SellGold = 100000
+  Image = rbxassetid://108666500553972
+  Name = 100K gold sack
+  NotQuest = true
+  NotBuy = true
+  Info = 100K It's a sack full of gold..
+  NotX = true
+}
+Cut it down= {
+  SellGold = 1000
+  Image = rbxassetid://139902211731378
+  Name = mysterious sack
+  NotQuest = true
+  NotBuy = true
+  Info = Although it looks like a small sack,, The space inside the sack is very spacious..
+}
+deadly poison= {
+  SellGold = 2000
+  Image = rbxassetid://113938200773698
+  Name = deadly poison
+  Info = It's deadly poison
+}
+cherry blossoms= {
+  SellGold = 3000
+  Image = rbxassetid://94401648876839
+  Name = cherry blossoms
+  Info = It is a cherry blossom with great magic that is said to be grown only in Paradise..
+}
+old curse shell= {
+  SellGold = 1000000
+  Image = rbxassetid://130218196472082
+  Name = old curse shell
+  NotQuest = true
+  NotBuy = true
+  Info = It looks like the shell of some weapon.. You get additional damage equal to..
+}
+curse core= {
+  SellGold = 250000
+  Image = rbxassetid://88258596700059
+  Name = curse core
+  Info = The curse evolved and formed a nucleus.. looks like one cell.
+}
+fur and leather= {
+  SellGold = 5000
+  Image = rbxassetid://134273703585466
+  Name = fur and leather
+  Info = It's wolf fur. It looks very warm..
+}
+jade= {
+  SellGold = 120
+  Image = rbxassetid://119924449924878
+  Name = jade
+  Info = This is jade that warriors carry as an amulet..
+}
+artificial stone= {
+  SellGold = 50000
+  Image = rbxassetid://94360429087486
+  Name = artificial stone
+  NotSell = true
+  NotQuest = true
+  Mana = 1500
+  NotBuy = true
+  Info = Magic, impurity, and divine power are in harmony... It's really mysterious.
+}
+--------------------------------------------------------------------------------
